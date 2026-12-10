@@ -5,6 +5,7 @@ project:
     - talks/**/index.qmd
 
 website:
+  favicon: favicon.svg
   title: "Apresentações — Tales Mançano"
   navbar:
     left:
