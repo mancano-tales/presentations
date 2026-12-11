@@ -9,6 +9,10 @@ Repositório de apresentações de Tales Mançano — slides prontos (PDF/PPTX) 
 - `talks/<slug>/index.qmd` com `format: revealjs` — para talks feitos como deck web nativo (em vez de arquivo binário).
 - `index.qmd` (raiz) — listagem automática de todos os talks, mais recente primeiro.
 
+## Curso em repositório próprio
+
+O minicurso [Agentes de IA para Pesquisa](https://tales.mancano.org/course-llm-agents-for-research/) não fica aqui: os slides, a ementa e os materiais estão em [`course-llm-agents-for-research`](https://github.com/mancano-tales/course-llm-agents-for-research).
+
 ## Como adicionar uma apresentação nova
 
 1. Crie `talks/<slug>/` (sugestão de nome: `YYYY-MM-DD_titulo-curto` ou `YYYY-MM_titulo-curto` se o dia exato não importa).

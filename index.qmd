@@ -12,3 +12,5 @@ title-block-banner: false
 ---
 
 Lista de apresentações (slides prontos e decks web) de Tales Mançano. Clique em um título para abrir os detalhes e baixar/ver o material.
+
+**Curso:** [Agentes de IA para Pesquisa](https://tales.mancano.org/course-llm-agents-for-research/), minicurso do Seminário Discente DCP-USP 2026, com Manoel Galdino e Felipe Lamarca.
