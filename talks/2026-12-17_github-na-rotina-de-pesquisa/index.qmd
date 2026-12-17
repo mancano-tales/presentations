@@ -1,0 +1,9 @@
+---
+title: "Como usar o Git na Rotina de Pesquisa"
+date: 2026-12-17
+categories: ["git", "ferramentas", "IA", "CERES"]
+---
+
+Oficina prática na Frente de Pesquisa CERES · IESP-UERJ sobre controle de versões com Git e GitHub na rotina de pesquisa em ciências sociais, combinando repositórios com armazenamento em nuvem (Google Drive/Dropbox), IDEs e agentes de IA.
+
+<a class="talk-download" href="2026-12-17_ceres-iesp_github-na-rotina-slides.pdf">Abrir slides (PDF)</a>
