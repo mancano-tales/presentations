@@ -57,11 +57,18 @@ jobs:
       # talks/ em sequência (reproduzido localmente rodando o loop inteiro).
       # Efeito: a página publicada carregava sem nenhum CSS customizado,
       # silenciosamente, sem erro no build.
-      - name: Copiar styles.css e favicon.svg (workaround do mesmo bug)
+      - name: Copiar styles.css, favicon.svg e site_libs (workaround do mesmo bug)
         shell: bash
         run: |
           cp styles.css _site/styles.css
           cp favicon.svg _site/favicon.svg
+          if [ -d site_libs ]; then
+            rm -rf _site/site_libs
+            cp -r site_libs _site/site_libs
+          fi
+          if [ -f index-listing.json ]; then
+            cp index-listing.json _site/index-listing.json
+          fi
 
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
