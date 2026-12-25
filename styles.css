@@ -100,3 +100,33 @@ h1, h2, h3, h4, .quarto-title-block .title {
   margin-top: 0.5rem;
   font-size: 0.9rem;
 }
+
+/* Celular: cada apresentação vira um bloco, com data, título, evento e lugar empilhados */
+@media (max-width: 640px) {
+  .quarto-listing-table.table thead {
+    display: none;
+  }
+
+  .quarto-listing-table.table,
+  .quarto-listing-table.table tbody,
+  .quarto-listing-table.table tr,
+  .quarto-listing-table.table td {
+    display: block;
+    width: 100%;
+  }
+
+  .quarto-listing-table.table tr {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+
+  .quarto-listing-table.table td {
+    padding: 0.1rem 0;
+    border: 0;
+  }
+
+  .quarto-listing-table.table td:not(:nth-child(2)) {
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+  }
+}
