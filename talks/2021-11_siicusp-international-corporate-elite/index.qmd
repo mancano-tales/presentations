@@ -8,6 +8,7 @@ event: '29º SIICUSP, etapa internacional'
 event-en: '29th SIICUSP, international stage'
 place: 'On-line'
 place-en: 'Online'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

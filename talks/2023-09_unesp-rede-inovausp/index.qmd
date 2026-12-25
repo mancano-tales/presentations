@@ -8,6 +8,7 @@ event: 'III Congresso de Ciências Sociais da UNESP'
 event-en: '3rd UNESP Social Sciences Congress'
 place: 'FCLAr-UNESP, Araraquara'
 place-en: 'FCLAr-UNESP, Araraquara'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

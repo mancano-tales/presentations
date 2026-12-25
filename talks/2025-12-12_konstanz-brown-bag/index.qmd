@@ -8,6 +8,7 @@ event: 'Politics, Policy and Society Brown Bag Seminar'
 event-en: 'Politics, Policy and Society Brown Bag Seminar'
 place: 'Universität Konstanz'
 place-en: 'University of Konstanz'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

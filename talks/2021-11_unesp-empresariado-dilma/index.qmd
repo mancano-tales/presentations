@@ -8,6 +8,7 @@ event: 'I Congresso de Ciências Sociais da UNESP'
 event-en: '1st UNESP Social Sciences Congress'
 place: 'FCLAr-UNESP'
 place-en: 'FCLAr-UNESP'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

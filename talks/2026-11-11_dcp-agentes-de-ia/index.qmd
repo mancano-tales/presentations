@@ -8,6 +8,7 @@ event: 'Minicurso no Seminário Discente DCP-USP'
 event-en: 'Short course, DCP-USP Graduate Student Seminar'
 place: 'USP, São Paulo'
 place-en: 'USP, São Paulo'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

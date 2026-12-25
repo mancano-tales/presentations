@@ -8,6 +8,7 @@ event: 'SPSAS on Regulatory Governance'
 event-en: 'SPSAS on Regulatory Governance'
 place: 'FGV, São Paulo'
 place-en: 'FGV, São Paulo'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

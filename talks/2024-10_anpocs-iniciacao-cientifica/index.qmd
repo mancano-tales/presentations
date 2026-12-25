@@ -8,6 +8,7 @@ event: '48º Encontro Anual da ANPOCS'
 event-en: '48th ANPOCS Annual Meeting'
 place: 'Unicamp, Campinas'
 place-en: 'Unicamp, Campinas'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

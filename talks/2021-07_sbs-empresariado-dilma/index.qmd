@@ -8,6 +8,7 @@ event: '20º Congresso Brasileiro de Sociologia (SBS)'
 event-en: '20th Brazilian Congress of Sociology (SBS)'
 place: 'On-line'
 place-en: 'Online'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

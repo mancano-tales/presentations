@@ -8,6 +8,7 @@ event: 'Oficina da Frente de Pesquisa CERES'
 event-en: 'CERES research group workshop'
 place: 'IESP-UERJ'
 place-en: 'IESP-UERJ'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

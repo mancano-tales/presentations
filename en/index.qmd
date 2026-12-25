@@ -8,12 +8,13 @@ listing:
     - "!../talks/2025_antitrust-industrial-policy-verify-data/index.qmd"
     - "!../talks/2023_book-review-upgrading-regimes/index.qmd"
   type: table
-  fields: [when-en, title-en, event-en, place-en]
+  fields: [when-en, title-en, event-en, place-en, slides-lang]
   field-display-names:
     when-en: "When"
     title-en: "Title"
     event-en: "Event"
     place-en: "Place"
+    slides-lang: "Slides in"
   field-links: [title-en]
   sort: "date desc"
   sort-ui: false

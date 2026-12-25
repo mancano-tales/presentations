@@ -8,6 +8,7 @@ event: 'Seminário EDUC 404, Lemann Center'
 event-en: 'EDUC 404 seminar, Lemann Center'
 place: 'Stanford University'
 place-en: 'Stanford University'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

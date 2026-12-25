@@ -8,6 +8,7 @@ event: 'I ELAMSS, Encontro Latino-Americano de Movimentos Socioespaciais e Socio
 event-en: '1st ELAMSS, Latin American Meeting on Socio-spatial and Socio-territorial Movements'
 place: 'IPPRI-UNESP, São Paulo'
 place-en: 'IPPRI-UNESP, São Paulo'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

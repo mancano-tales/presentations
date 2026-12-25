@@ -8,6 +8,7 @@ event: '28º SIICUSP'
 event-en: '28th SIICUSP, USP undergraduate research symposium'
 place: 'FFLCH-USP'
 place-en: 'FFLCH-USP'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

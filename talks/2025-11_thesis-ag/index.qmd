@@ -8,6 +8,7 @@ event: 'AG Meeting, Economia Política Comparada'
 event-en: 'AG Meeting, Comparative Political Economy'
 place: 'Universität Konstanz'
 place-en: 'University of Konstanz'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

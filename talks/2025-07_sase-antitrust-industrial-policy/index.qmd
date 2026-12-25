@@ -8,6 +8,7 @@ event: 'SASE 2025, Society for the Advancement of Socio-Economics'
 event-en: 'SASE 2025, Society for the Advancement of Socio-Economics'
 place: 'Montréal'
 place-en: 'Montréal'
+slides-lang: EN
 ---
 
 ::: {.talk-event}

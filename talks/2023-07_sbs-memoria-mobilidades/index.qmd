@@ -8,6 +8,7 @@ event: '21º Congresso Brasileiro de Sociologia (SBS)'
 event-en: '21st Brazilian Congress of Sociology (SBS)'
 place: 'UFPA, Belém'
 place-en: 'UFPA, Belém'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

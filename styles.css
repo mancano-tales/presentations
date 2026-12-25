@@ -62,7 +62,8 @@ h1, h2, h3, h4, .quarto-title-block .title {
 }
 
 /* Lista: data e lugar sem quebrar no meio */
-.quarto-listing-table.table td:first-child {
+.quarto-listing-table.table td:first-child,
+.quarto-listing-table.table th:last-child {
   white-space: nowrap;
 }
 
@@ -128,5 +129,9 @@ h1, h2, h3, h4, .quarto-title-block .title {
   .quarto-listing-table.table td:not(:nth-child(2)) {
     color: var(--ink-soft);
     font-size: 0.9rem;
+  }
+
+  .quarto-listing-table.table td:last-child::before {
+    content: "Slides: ";
   }
 }

@@ -8,6 +8,7 @@ event: '22º Congresso Brasileiro de Sociologia (SBS)'
 event-en: '22nd Brazilian Congress of Sociology (SBS)'
 place: 'USP, São Paulo'
 place-en: 'USP, São Paulo'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

@@ -8,6 +8,7 @@ event: 'Webinar Métodos em Ação (LAPS-USP)'
 event-en: 'Methods in Action webinar (LAPS-USP)'
 place: 'On-line'
 place-en: 'Online'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

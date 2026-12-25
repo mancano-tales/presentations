@@ -13,11 +13,15 @@ Repositório de apresentações de Tales Mançano — slides em PDF e, no futuro
 
 Os slides das duas sessões entram na lista como qualquer apresentação (`talks/2026-11-11_dcp-agentes-de-ia/`). A fonte, a ementa e os materiais ficam em [`course-llm-agents-for-research`](https://github.com/mancano-tales/course-llm-agents-for-research).
 
+## O que fica aqui e o que não fica
+
+Este repositório é público e existe para divulgar o que já foi apresentado: slides, título, data, evento e lugar. Preparação, submissões, prazos, contatos e notas de cada evento ficam em repositório privado; nada disso entra aqui.
+
 ## Como adicionar uma apresentação nova
 
 1. Crie `talks/<slug>/` (sugestão de nome: `YYYY-MM-DD_titulo-curto` ou `YYYY-MM_titulo-curto` se o dia exato não importa).
 2. Coloque o PDF com data e evento no nome (`2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf`) ou o deck revealjs.
-3. Copie o `index.qmd` de outro talk e troque `title`, `date`, `when`, `event`, `place` (e as versões `-en`), o texto e o nome do PDF.
+3. Copie o `index.qmd` de outro talk e troque `title`, `date`, `when`, `event`, `place` (e as versões `-en`), `slides-lang` (`PT` ou `EN`, o idioma dos slides), o texto e o nome do PDF.
 4. `git add`, commit, push — o GitHub Actions renderiza e publica em `gh-pages` automaticamente.
 
 ## Renderizar localmente

@@ -8,6 +8,7 @@ event: 'X Seminário Discente do PPGS-USP'
 event-en: '10th PPGS-USP Graduate Student Seminar (Sociology)'
 place: 'USP, São Paulo'
 place-en: 'USP, São Paulo'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

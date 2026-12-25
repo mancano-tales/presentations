@@ -8,6 +8,7 @@ event: 'I Seminário Interno do KRISIS'
 event-en: '1st KRISIS Internal Seminar'
 place: 'USP, São Paulo'
 place-en: 'USP, São Paulo'
+slides-lang: PT
 ---
 
 ::: {.talk-event}

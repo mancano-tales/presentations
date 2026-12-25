@@ -8,6 +8,7 @@ event: 'I Seminário Políticas Educacionais no Brasil'
 event-en: '1st Seminar on Education Policy in Brazil'
 place: 'CEM-USP, São Paulo'
 place-en: 'CEM-USP, São Paulo'
+slides-lang: EN
 ---
 
 ::: {.talk-event}
