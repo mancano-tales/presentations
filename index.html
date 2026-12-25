@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt" xml:lang="pt"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.11.10">
@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294c318918178e6644cc5b7826cf49fd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-eda6d349c1577040fd99b649042f7ccb.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -64,17 +64,17 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
   }
 }</script>
 <script>
@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-when','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author"],
     };
@@ -137,18 +137,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sítio">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Apresentações — Tales Mançano</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -160,7 +160,7 @@ window.Quarto = {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://mancano-tales.github.io/"> <i class="bi bi-house" role="img">
+    <a class="nav-link" href="https://tales.mancano.org/"> <i class="bi bi-house" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -168,7 +168,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
+            <div id="quarto-search" class="" title="Procurar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -201,6 +201,13 @@ window.Quarto = {
 
 <p>Lista de apresentações (slides prontos e decks web) de Tales Mançano. Clique em um título para abrir os detalhes e baixar/ver o material.</p>
 <p><strong>Curso:</strong> <a href="https://tales.mancano.org/course-llm-agents-for-research/">Agentes de IA para Pesquisa</a>, minicurso do Seminário Discente DCP-USP 2026, com Manoel Galdino e Felipe Lamarca.</p>
+<p><strong>Outras apresentações, sem slides aqui:</strong></p>
+<ul>
+<li>10 nov. 2026: XVI Seminário Discente do PPGCP-USP, sessão temática “The Political Economy of Brazilian Public Policy”.</li>
+<li>2024: “Meta-análise dos estudos sobre evasão na educação superior”, XIV Seminário Discente do PPGCP-USP.</li>
+<li>28–29 nov. 2023: “Atitudes empresariais frente à internacionalização: um estudo de grandes empresas brasileiras”, XI Seminário Fluminense de Sociologia, GT Sociologia Econômica.</li>
+<li>12–14 out. 2022: “O Programa de Monitoria (PEEG) na disciplina de Métodos e Técnicas de Pesquisa em Ciências Sociais”, pôster coletivo, 7º Congresso de Graduação da USP.</li>
+</ul>
 
 
 
@@ -209,7 +216,7 @@ window.Quarto = {
 <div class="listing-actions-group">
     <div class="input-group input-group-sm quarto-listing-filter">
       <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
+      <input type="text" class="search form-control" placeholder="Filtro">
     </div>
 </div>
 <table class="quarto-listing-table table">
@@ -217,24 +224,24 @@ window.Quarto = {
 <tr>
 
 <th>
-Date
+Quando
 </th>
 
 <th>
-Title
+Título
 </th>
 
 <th>
-Categories
+Temas
 </th>
 
 </tr>
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-categories="Z2l0JTJDZmVycmFtZW50YXMlMkNJQSUyQ0NFUkVT" data-listing-date-sort="1797465600000" data-listing-file-modified-sort="1798163950878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41" data-listing-title-sort="Como usar o Git na Rotina de Pesquisa" data-listing-filename-sort="index.qmd">
+<tr data-index="0" data-categories="Z2l0JTJDZmVycmFtZW50YXMlMkNJQSUyQ0NFUkVT" data-listing-date-sort="1797465600000" data-listing-file-modified-sort="1798200039401" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41" data-listing-title-sort="Como usar o Git na Rotina de Pesquisa" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Dec 17, 2026</span>
+<span class="listing-when">17 dez. 2026</span>
 </td>
 <td>
 <a href="./talks/2026-12-17_github-na-rotina-de-pesquisa/index.html" class="title listing-title">Como usar o Git na Rotina de Pesquisa</a>
@@ -245,64 +252,129 @@ Categories
 
 </tr>
 
-<tr data-index="1" data-categories="YW50aXRydXN0ZSUyQ0ZUMUI=" data-listing-date-sort="1785715200000" data-listing-file-modified-sort="1798163950869" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16" data-listing-title-sort="Antitrust as Industrial Policy" data-listing-filename-sort="index.qmd">
+<tr data-index="1" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNDRU0=" data-listing-date-sort="1795651200000" data-listing-file-modified-sort="1798200039398" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16" data-listing-title-sort="Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Aug 3, 2026</span>
+<span class="listing-when">26 nov. 2026</span>
+</td>
+<td>
+<a href="./talks/2026-11-26_cem-clivagens-politicas/index.html" class="title listing-title">Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento</a>
+</td>
+<td>
+<span class="listing-categories">dissertação, educação superior, CEM</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNDRU0=" data-listing-date-sort="1795564800000" data-listing-file-modified-sort="1798200039396" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16" data-listing-title-sort="Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">25 nov. 2026</span>
+</td>
+<td>
+<a href="./talks/2026-11-25_cem-quem-paga-a-conta/index.html" class="title listing-title">Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária</a>
+</td>
+<td>
+<span class="listing-categories">dissertação, educação superior, CEM</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNVU1A=" data-listing-date-sort="1794182400000" data-listing-file-modified-sort="1798200039394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21" data-listing-title-sort="A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">9 nov. 2026</span>
+</td>
+<td>
+<a href="./talks/2026-11-09_ppgs-politica-redistributiva/index.html" class="title listing-title">A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025</a>
+</td>
+<td>
+<span class="listing-categories">dissertação, educação superior, USP</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="YW50aXRydXN0ZSUyQ1NQU0FT" data-listing-date-sort="1785888000000" data-listing-file-modified-sort="1798200039389" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="30" data-listing-title-sort="Antitrust as Industrial Policy" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">5 ago. 2026</span>
 </td>
 <td>
 <a href="./talks/2026-08-03_antitrust-industrial-policy-ft1b/index.html" class="title listing-title">Antitrust as Industrial Policy</a>
 </td>
 <td>
-<span class="listing-categories">antitruste, FT1B</span>
+<span class="listing-categories">antitruste, SPSAS</span>
 </td>
 
 </tr>
 
-<tr data-index="2" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDQ0VN" data-listing-date-sort="1764720000000" data-listing-file-modified-sort="1798163950864" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34" data-listing-title-sort="Apresentação da Dissertação — CEM" data-listing-filename-sort="index.qmd">
+<tr data-index="5" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNTdGFuZm9yZA==" data-listing-date-sort="1771286400000" data-listing-file-modified-sort="1798200039369" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22" data-listing-title-sort="How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Dec 3, 2025</span>
+<span class="listing-when">17 fev. 2026</span>
 </td>
 <td>
-<a href="./talks/2025-12_thesis-cem/index.html" class="title listing-title">Apresentação da Dissertação — CEM</a>
+<a href="./talks/2026-02-17_stanford-lemann-tertiary-access/index.html" class="title listing-title">How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)</a>
 </td>
 <td>
-<span class="listing-categories">dissertação, CEM</span>
-</td>
-
-</tr>
-
-<tr data-index="3" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDYmFuY2E=" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1798163950857" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34" data-listing-title-sort="Apresentação da Dissertação — Banca AG" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">Nov 18, 2025</span>
-</td>
-<td>
-<a href="./talks/2025-11_thesis-ag/index.html" class="title listing-title">Apresentação da Dissertação — Banca AG</a>
-</td>
-<td>
-<span class="listing-categories">dissertação, banca</span>
+<span class="listing-categories">dissertação, educação superior, Stanford</span>
 </td>
 
 </tr>
 
-<tr data-index="4" data-categories="YW50aXRydXN0ZSUyQ3Jhc2N1bmhv" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1798163950864" data-listing-date-modified-sort="1798163950000" data-listing-reading-time-sort="1" data-listing-word-count-sort="39" data-listing-title-sort="Antitrust as Industrial Policy (verify-data)" data-listing-filename-sort="index.qmd">
+<tr data-index="6" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNLb25zdGFueg==" data-listing-date-sort="1765497600000" data-listing-file-modified-sort="1798200039364" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="18" data-listing-title-sort="The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Jan 1, 2025</span>
+<span class="listing-when">12 dez. 2025</span>
 </td>
 <td>
-<a href="./talks/2025_antitrust-industrial-policy-verify-data/index.html" class="title listing-title">Antitrust as Industrial Policy (verify-data)</a>
+<a href="./talks/2025-12-12_konstanz-brown-bag/index.html" class="title listing-title">The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis</a>
 </td>
 <td>
-<span class="listing-categories">antitruste, rascunho</span>
+<span class="listing-categories">dissertação, educação superior, Konstanz</span>
 </td>
 
 </tr>
 
-<tr data-index="5" data-categories="YW50aXRydXN0ZSUyQ1NCUw==" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1798163950866" data-listing-date-modified-sort="1798163950000" data-listing-reading-time-sort="1" data-listing-word-count-sort="34" data-listing-title-sort="Antitruste como Política Industrial (SBS)" data-listing-filename-sort="index.qmd">
+<tr data-index="7" data-categories="Y290YXMlMkNlZHVjYSVDMyVBNyVDMyVBM28lMjBzdXBlcmlvciUyQ0NFTQ==" data-listing-date-sort="1764806400000" data-listing-file-modified-sort="1798200039363" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34" data-listing-title-sort="A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Jan 1, 2025</span>
+<span class="listing-when">4 dez. 2025</span>
 </td>
 <td>
-<a href="./talks/2025_sbs-antitrust-industrial-policy/index.html" class="title listing-title">Antitruste como Política Industrial (SBS)</a>
+<a href="./talks/2025-12-04_cem-cotas-usp/index.html" class="title listing-title">A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados</a>
+</td>
+<td>
+<span class="listing-categories">cotas, educação superior, CEM</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNDRU0=" data-listing-date-sort="1764720000000" data-listing-file-modified-sort="1798200039367" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27" data-listing-title-sort="The Four &quot;Worlds&quot; of Brazilian Educational Reform: a comparative-historical analysis" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">3 dez. 2025</span>
+</td>
+<td>
+<a href="./talks/2025-12_thesis-cem/index.html" class="title listing-title">The Four “Worlds” of Brazilian Educational Reform: a comparative-historical analysis</a>
+</td>
+<td>
+<span class="listing-categories">dissertação, educação superior, CEM</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="ZGlzc2VydGElQzMlQTclQzMlQTNvJTJDZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNLb25zdGFueg==" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1798200039363" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="22" data-listing-title-sort="The Four Worlds of Brazilian Educational Reform" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">18 nov. 2025</span>
+</td>
+<td>
+<a href="./talks/2025-11_thesis-ag/index.html" class="title listing-title">The Four Worlds of Brazilian Educational Reform</a>
+</td>
+<td>
+<span class="listing-categories">dissertação, educação superior, Konstanz</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="YW50aXRydXN0ZSUyQ1NCUw==" data-listing-date-sort="1752537600000" data-listing-file-modified-sort="1798200039368" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21" data-listing-title-sort="Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">15–18 jul. 2025</span>
+</td>
+<td>
+<a href="./talks/2025_sbs-antitrust-industrial-policy/index.html" class="title listing-title">Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)</a>
 </td>
 <td>
 <span class="listing-categories">antitruste, SBS</span>
@@ -310,48 +382,204 @@ Categories
 
 </tr>
 
-<tr data-index="6" data-categories="Ym9vayUyMHJldmlldyUyQzIwMjM=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1798163950840" data-listing-date-modified-sort="1798163950000" data-listing-reading-time-sort="1" data-listing-word-count-sort="27" data-listing-title-sort="Book Review: The Political Economy of Upgrading Regimes (Michael Schedelik)" data-listing-filename-sort="index.qmd">
+<tr data-index="11" data-categories="YW50aXRydXN0ZSUyQ1NBU0U=" data-listing-date-sort="1752019200000" data-listing-file-modified-sort="1798200039356" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="34" data-listing-title-sort="Antitrust as Industrial Policy: Government-Sponsored Mergers as Passive Industrial Policy in Brazil, 1995–2002" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Jan 1, 2023</span>
+<span class="listing-when">jul. 2025</span>
+</td>
+<td>
+<a href="./talks/2025-07_sase-antitrust-industrial-policy/index.html" class="title listing-title">Antitrust as Industrial Policy: Government-Sponsored Mergers as Passive Industrial Policy in Brazil, 1995–2002</a>
+</td>
+<td>
+<span class="listing-categories">antitruste, SASE</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="ZWR1Y2ElQzMlQTclQzMlQTNvJTIwc3VwZXJpb3IlMkNBTlBPQ1M=" data-listing-date-sort="1729641600000" data-listing-file-modified-sort="1798200039354" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23" data-listing-title-sort="Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">23–25 out. 2024</span>
+</td>
+<td>
+<a href="./talks/2024-10_anpocs-iniciacao-cientifica/index.html" class="title listing-title">Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)</a>
+</td>
+<td>
+<span class="listing-categories">educação superior, ANPOCS</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="ZWNvbm9taWElMjBwb2wlQzMlQUR0aWNhJTJDcmVzZW5oYQ==" data-listing-date-sort="1704067200000" data-listing-file-modified-sort="1798200039336" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="20" data-listing-title-sort="Book Review: The Political Economy of Upgrading Regimes (Michael Schedelik)" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">2024</span>
 </td>
 <td>
 <a href="./talks/2023_book-review-upgrading-regimes/index.html" class="title listing-title">Book Review: The Political Economy of Upgrading Regimes (Michael Schedelik)</a>
 </td>
 <td>
-<span class="listing-categories">book review, 2023</span>
+<span class="listing-categories">economia política, resenha</span>
 </td>
 
 </tr>
 
-<tr data-index="7" data-categories="YW50aXRydXN0ZSUyQ0tSSVNJUyUyQzIwMjM=" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1798163950846" data-listing-date-modified-sort="1798163950000" data-listing-reading-time-sort="1" data-listing-word-count-sort="44" data-listing-title-sort="Atitudes Empresariais — I Seminário KRISIS" data-listing-filename-sort="index.qmd">
+<tr data-index="14" data-categories="ZW1wcmVzYXJpYWRvJTJDU0lJQ1VTUA==" data-listing-date-sort="1702339200000" data-listing-file-modified-sort="1798200039351" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="16" data-listing-title-sort="Atitudes Empresariais e Internacionalização: um estudo de grandes empresas brasileiras" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Jan 1, 2023</span>
+<span class="listing-when">12 dez. 2023</span>
 </td>
 <td>
-<a href="./talks/2023_seminario-krisis-atitudes-empresariais/index.html" class="title listing-title">Atitudes Empresariais — I Seminário KRISIS</a>
+<a href="./talks/2023_siicusp-atitudes-empresariais/index.html" class="title listing-title">Atitudes Empresariais e Internacionalização: um estudo de grandes empresas brasileiras</a>
 </td>
 <td>
-<span class="listing-categories">antitruste, KRISIS, 2023</span>
+<span class="listing-categories">empresariado, SIICUSP</span>
 </td>
 
 </tr>
 
-<tr data-index="8" data-categories="YW50aXRydXN0ZSUyQ1NJSUNVU1AlMkMyMDIz" data-listing-date-sort="1672531200000" data-listing-file-modified-sort="1798163950846" data-listing-date-modified-sort="1798163950000" data-listing-reading-time-sort="1" data-listing-word-count-sort="32" data-listing-title-sort="Atitudes Empresariais e Internacionalização — 31º SIICUSP" data-listing-filename-sort="index.qmd">
+<tr data-index="15" data-categories="aW5vdmElQzMlQTclQzMlQTNvJTJDVU5FU1A=" data-listing-date-sort="1695600000000" data-listing-file-modified-sort="1798200039335" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="28" data-listing-title-sort="Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)" data-listing-filename-sort="index.qmd">
 <td>
-<span class="listing-date">Jan 1, 2023</span>
+<span class="listing-when">25–29 set. 2023</span>
 </td>
 <td>
-<a href="./talks/2023_siicusp-atitudes-empresariais/index.html" class="title listing-title">Atitudes Empresariais e Internacionalização — 31º SIICUSP</a>
+<a href="./talks/2023-09_unesp-rede-inovausp/index.html" class="title listing-title">Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)</a>
 </td>
 <td>
-<span class="listing-categories">antitruste, SIICUSP, 2023</span>
+<span class="listing-categories">inovação, UNESP</span>
+</td>
+
+</tr>
+
+<tr data-index="16" data-categories="ZW1wcmVzYXJpYWRvJTJDS1JJU0lT" data-listing-date-sort="1691625600000" data-listing-file-modified-sort="1798200039350" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="15" data-listing-title-sort="Atitudes Empresariais" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">10 ago. 2023</span>
+</td>
+<td>
+<a href="./talks/2023_seminario-krisis-atitudes-empresariais/index.html" class="title listing-title">Atitudes Empresariais</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, KRISIS</span>
+</td>
+
+</tr>
+
+<tr data-index="17" data-categories="c29jaW9sb2dpYSUyMGJyYXNpbGVpcmElMkNTQlM=" data-listing-date-sort="1689033600000" data-listing-file-modified-sort="1798200039324" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="35" data-listing-title-sort="Projeto SBS Memória: pertencimentos e mobilidades socioespaciais" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">11–14 jul. 2023</span>
+</td>
+<td>
+<a href="./talks/2023-07_sbs-memoria-mobilidades/index.html" class="title listing-title">Projeto SBS Memória: pertencimentos e mobilidades socioespaciais</a>
+</td>
+<td>
+<span class="listing-categories">sociologia brasileira, SBS</span>
+</td>
+
+</tr>
+
+<tr data-index="18" data-categories="SGVsaSVDMyVCM3BvbGlzJTJDU0lJQ1VTUA==" data-listing-date-sort="1666656000000" data-listing-file-modified-sort="1798200039308" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="19" data-listing-title-sort="Dando conta da crise: a formação da favela de Heliópolis, de suas associações e a importância dessas organizações" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">25 out. 2022</span>
+</td>
+<td>
+<a href="./talks/2022-10-25_siicusp-heliopolis/index.html" class="title listing-title">Dando conta da crise: a formação da favela de Heliópolis, de suas associações e a importância dessas organizações</a>
+</td>
+<td>
+<span class="listing-categories">Heliópolis, SIICUSP</span>
+</td>
+
+</tr>
+
+<tr data-index="19" data-categories="ZW1wcmVzYXJpYWRvJTJDU0lJQ1VTUA==" data-listing-date-sort="1638144000000" data-listing-file-modified-sort="1798200039306" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="20" data-listing-title-sort="The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">29 nov.–2 dez. 2021</span>
+</td>
+<td>
+<a href="./talks/2021-11_siicusp-international-corporate-elite/index.html" class="title listing-title">The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, SIICUSP</span>
+</td>
+
+</tr>
+
+<tr data-index="20" data-categories="ZW1wcmVzYXJpYWRvJTJDVU5FU1A=" data-listing-date-sort="1636329600000" data-listing-file-modified-sort="1798200039307" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="19" data-listing-title-sort="O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">8–12 nov. 2021</span>
+</td>
+<td>
+<a href="./talks/2021-11_unesp-empresariado-dilma/index.html" class="title listing-title">O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, UNESP</span>
+</td>
+
+</tr>
+
+<tr data-index="21" data-categories="ZW1wcmVzYXJpYWRvJTJDU0lJQ1VTUA==" data-listing-date-sort="1634601600000" data-listing-file-modified-sort="1798200039301" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32" data-listing-title-sort="Empresariado e política no Brasil" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">19 out. 2021</span>
+</td>
+<td>
+<a href="./talks/2021-10-19_siicusp-empresariado-politica/index.html" class="title listing-title">Empresariado e política no Brasil</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, SIICUSP</span>
+</td>
+
+</tr>
+
+<tr data-index="22" data-categories="cGFuZGVtaWElMkNVU1A=" data-listing-date-sort="1628726400000" data-listing-file-modified-sort="1798200039299" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50" data-listing-title-sort="&quot;Solidariedade&quot; em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">12 ago. 2021</span>
+</td>
+<td>
+<a href="./talks/2021-08-12_webinar-solidariedade-pandemia/index.html" class="title listing-title">“Solidariedade” em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital</a>
+</td>
+<td>
+<span class="listing-categories">pandemia, USP</span>
+</td>
+
+</tr>
+
+<tr data-index="23" data-categories="ZW1wcmVzYXJpYWRvJTJDU0JT" data-listing-date-sort="1626048000000" data-listing-file-modified-sort="1798200039298" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="23" data-listing-title-sort="O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">12–17 jul. 2021</span>
+</td>
+<td>
+<a href="./talks/2021-07_sbs-empresariado-dilma/index.html" class="title listing-title">O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, SBS</span>
+</td>
+
+</tr>
+
+<tr data-index="24" data-categories="ZW1wcmVzYXJpYWRvJTJDU0lJQ1VTUA==" data-listing-date-sort="1605052800000" data-listing-file-modified-sort="1798200039296" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="31" data-listing-title-sort="O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">11 nov. 2020</span>
+</td>
+<td>
+<a href="./talks/2020-11-11_siicusp-empresariado-dilma/index.html" class="title listing-title">O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff</a>
+</td>
+<td>
+<span class="listing-categories">empresariado, SIICUSP</span>
+</td>
+
+</tr>
+
+<tr data-index="25" data-categories="bW92aW1lbnRvJTIwZXN0dWRhbnRpbCUyQ0VMQU1TUw==" data-listing-date-sort="1548633600000" data-listing-file-modified-sort="1798200039285" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41" data-listing-title-sort="42º CONUBES e a dinâmica política dos espaços estudantis" data-listing-filename-sort="index.qmd">
+<td>
+<span class="listing-when">28–31 jan. 2019</span>
+</td>
+<td>
+<a href="./talks/2019-01-28_elamss-conubes/index.html" class="title listing-title">42º CONUBES e a dinâmica política dos espaços estudantis</a>
+</td>
+<td>
+<span class="listing-categories">movimento estudantil, ELAMSS</span>
 </td>
 
 </tr>
 
 </tbody>
 </table>
-<div class="listing-no-matching d-none">No matching items</div>
+<div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -378,12 +606,12 @@ Categories
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiada");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiada");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -827,7 +1055,7 @@ Categories
   });
   </script>
   <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
   </script>
 </div> <!-- /content -->
 
