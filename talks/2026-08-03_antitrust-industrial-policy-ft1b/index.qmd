@@ -1,9 +1,10 @@
 ---
-title: "Antitrust as Industrial Policy"
-date: 2026-08-03
-categories: ["antitruste", "FT1B"]
+title: 'Antitrust as Industrial Policy'
+date: 2026-08-05
+when: "5 ago. 2026"
+categories: ["antitruste", "SPSAS"]
 ---
 
-Slides da apresentação "Antitrust as Industrial Policy" (painel/sessão FT1B, 2026-08-03), com Nahoum.
+São Paulo School of Advanced Science (SPSAS) on Regulatory Governance, FGV, São Paulo, Student Flash Talks 1, 5 de agosto de 2026. Trabalho com André Vereta-Nahoum.
 
 <a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>

@@ -1,0 +1,11 @@
+---
+title: 'Antitrust as Industrial Policy: Government-Sponsored Mergers as Passive Industrial Policy in Brazil, 1995–2002'
+date: 2025-07-09
+date-format: "MMMM [de] YYYY"
+when: "jul. 2025"
+categories: ["antitruste", "SASE"]
+---
+
+Encontro anual da Society for the Advancement of Socio-Economics (SASE) 2025, Montréal, julho de 2025. Trabalho com André Vereta-Nahoum, que fez a apresentação. Há também uma [versão anterior dos slides](../2025_antitrust-industrial-policy-verify-data/index.qmd).
+
+<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

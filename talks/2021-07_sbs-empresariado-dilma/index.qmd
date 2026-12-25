@@ -1,0 +1,11 @@
+---
+title: 'O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff'
+date: 2021-07-12
+date-format: "MMMM [de] YYYY"
+when: "12–17 jul. 2021"
+categories: ["empresariado", "SBS"]
+---
+
+20º Congresso Brasileiro de Sociologia (SBS), on-line, de 12 a 17 de julho de 2021, modalidade Sociólogos do Futuro.
+
+<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

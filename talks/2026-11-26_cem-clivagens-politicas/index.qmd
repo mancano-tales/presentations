@@ -1,0 +1,10 @@
+---
+title: 'Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento'
+date: 2026-11-26
+when: "26 nov. 2026"
+categories: ["dissertação", "educação superior", "CEM"]
+---
+
+II Seminário Políticas Educacionais no Brasil (CEM-USP), 26 de novembro de 2026.
+
+<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>

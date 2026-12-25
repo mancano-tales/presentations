@@ -1,0 +1,11 @@
+---
+title: 'O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff'
+date: 2021-11-08
+date-format: "MMMM [de] YYYY"
+when: "8–12 nov. 2021"
+categories: ["empresariado", "UNESP"]
+---
+
+I Congresso de Ciências Sociais da UNESP/FCLAr, de 8 a 12 de novembro de 2021.
+
+<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

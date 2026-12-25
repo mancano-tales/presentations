@@ -1,10 +1,10 @@
 ---
-title: "Apresentação da Dissertação — CEM"
+title: 'The Four "Worlds" of Brazilian Educational Reform: a comparative-historical analysis'
 date: 2025-12-03
-categories: ["dissertação", "CEM"]
+when: "3 dez. 2025"
+categories: ["dissertação", "educação superior", "CEM"]
 ---
 
-> **Aviso**: existem duas versões/exportações deste talk nos arquivos de origem, com tamanhos diferentes — mantidas as duas até o autor confirmar qual é a definitiva.
+I Seminário Políticas Educacionais no Brasil (CEM-USP), 3 de dezembro de 2025, mesa 3, "Diferentes Dimensões das Desigualdades nas Políticas Educacionais no Brasil".
 
-<a class="talk-download" href="2025-12-03_TMancano_CEM-Slides.pdf">Versão 1 (PDF)</a><br>
-<a class="talk-download" href="2025-12-12-2025-12-3-Pres-CEM-Slides-TMancano.pdf">Versão 2 (PDF)</a>
+<a class="talk-download" href="2025-12-03_TMancano_CEM-Slides.pdf">Abrir slides (PDF)</a>

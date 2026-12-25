@@ -1,10 +1,10 @@
 ---
-title: "Apresentação da Dissertação — Banca AG"
+title: 'The Four Worlds of Brazilian Educational Reform'
 date: 2025-11-18
-categories: ["dissertação", "banca"]
+when: "18 nov. 2025"
+categories: ["dissertação", "educação superior", "Konstanz"]
 ---
 
-> **Aviso**: existem duas versões/exportações deste talk nos arquivos de origem, com tamanhos diferentes — mantidas as duas até o autor confirmar qual é a definitiva.
+AG Meeting de Economia Política Comparada, cluster "The Politics of Inequality", Universität Konstanz, 18 de novembro de 2025.
 
-<a class="talk-download" href="2025-11-18-AG_Slides-TMancano.pdf">Versão 1 (PDF)</a><br>
-<a class="talk-download" href="2025-11-18_TMancano_AG-Slides.pdf">Versão 2 (PDF)</a>
+<a class="talk-download" href="2025-11-18_TMancano_AG-Slides.pdf">Abrir slides (PDF)</a>

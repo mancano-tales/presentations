@@ -1,10 +1,10 @@
 ---
-title: "Atitudes Empresariais — I Seminário KRISIS"
-date: 2023-01-01
-date-modified: last-modified
-categories: ["antitruste", "KRISIS", "2023"]
+title: 'Atitudes Empresariais'
+date: 2023-08-10
+when: "10 ago. 2023"
+categories: ["empresariado", "KRISIS"]
 ---
 
-> **Data aproximada**: só se sabe o ano (2023) e o evento (I Seminário KRISIS) pelo nome do arquivo de origem — confirmar o dia exato antes de divulgar. Havia duas cópias byte-idênticas do arquivo na origem; mantida apenas uma.
+I Seminário Interno do KRISIS, USP, 10 de agosto de 2023.
 
 <a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

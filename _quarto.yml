@@ -13,7 +13,9 @@ website:
         text: Todas as apresentações
     right:
       - icon: house
-        href: https://mancano-tales.github.io/
+        href: https://tales.mancano.org/
+
+lang: pt
 
 format:
   html:

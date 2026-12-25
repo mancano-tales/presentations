@@ -1,6 +1,6 @@
 # presentations
 
-Repositório de apresentações de Tales Mançano — slides prontos (PDF/PPTX) e, no futuro, decks web construídos em Quarto/revealjs. Publicado via GitHub Pages e linkado a partir do [site pessoal](https://mancano-tales.github.io/).
+Repositório de apresentações de Tales Mançano — slides prontos (PDF/PPTX) e, no futuro, decks web construídos em Quarto/revealjs. Publicado via GitHub Pages e linkado a partir do [site pessoal](https://tales.mancano.org/).
 
 ## Estrutura
 
@@ -17,7 +17,7 @@ O minicurso [Agentes de IA para Pesquisa](https://tales.mancano.org/course-llm-a
 
 1. Crie `talks/<slug>/` (sugestão de nome: `YYYY-MM-DD_titulo-curto` ou `YYYY-MM_titulo-curto` se o dia exato não importa).
 2. Coloque o arquivo (`slides.pdf`/`slides.pptx`) ou o deck revealjs (`index.qmd` com formato `revealjs`).
-3. Se o talk for um arquivo pronto, crie um `index.qmd` simples com YAML (`title`, `date`, `categories`) e um link `<a class="talk-download" href="slides.pdf">...</a>`.
+3. Se o talk for um arquivo pronto, crie um `index.qmd` simples com YAML (`title`, `date`, `when`, `categories`) e um link `<a class="talk-download" href="slides.pdf">...</a>`.
 4. `git add`, commit, push — o GitHub Actions renderiza e publica em `gh-pages` automaticamente.
 
 ## Renderizar localmente
@@ -36,6 +36,12 @@ find talks -type f ! -name "*.qmd" | while read -r f; do
 done
 ```
 
-## Aviso sobre metadados
+## Datas e versões
 
-Os talks migrados na criação deste repositório (2026-08-25) tiveram título/data/venue **inferidos a partir do nome do arquivo de origem**, sem confirmação item a item com o autor. Vários têm data aproximada (só o ano é conhecido) ou duas versões concorrentes do mesmo talk mantidas lado a lado. Revise antes de divulgar amplamente — ver `0-meta` do repositório raiz (`MancanoSync/0-meta/plan/2026-08-25_Plano_Criar_Repo_Presentations.md`) para o levantamento completo.
+As datas foram conferidas em 2026-12-25 com certificados, programações, e-mails e agenda. Regras das páginas:
+
+- `date` ordena a lista; `when` é o texto que aparece nela. Quando o dia exato não é conhecido, `when` traz o período do evento ou só o ano, e `date-format` mostra só o mês ou o ano na página.
+- Cada página aponta para um arquivo só. Outras versões continuam na pasta, sem link.
+- `2025_antitrust-industrial-policy-verify-data` é uma versão anterior dos slides da SASE 2025: fica acessível pela página da SASE, fora da lista.
+- Nos PPTX incluídos a partir de 2026-12-25, as notas do apresentador foram retiradas.
+- As pastas não mudam de nome depois de publicadas, mesmo quando a data no nome é aproximada ou errada: o endereço público depende delas.

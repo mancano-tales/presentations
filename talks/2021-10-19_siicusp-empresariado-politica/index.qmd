@@ -1,0 +1,10 @@
+---
+title: 'Empresariado e política no Brasil'
+date: 2021-10-19
+when: "19 out. 2021"
+categories: ["empresariado", "SIICUSP"]
+---
+
+29º SIICUSP, FFLCH-USP, 19 de outubro de 2021, mesa 34. Apresentação coletiva, com Flávia Couto e Silva, Laura Guidugli Godoy, Rafael da Silva Costa e Yasmim Soares Ribeiro.
+
+<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

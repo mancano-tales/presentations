@@ -1,10 +1,11 @@
 ---
-title: "Antitrust as Industrial Policy (verify-data)"
-date: 2025-01-01
-date-modified: last-modified
-categories: ["antitruste", "rascunho"]
+title: 'Antitrust as Industrial Policy (versão anterior)'
+date: 2025-07-01
+date-format: "YYYY"
+when: "2025"
+categories: ["antitruste", "versão anterior"]
 ---
 
-> **Aviso**: o nome original do arquivo ("VERIFY-data") sugere que esta é uma versão de rascunho/checagem de dados, não necessariamente a versão final apresentada em público. Revisar se ainda faz sentido manter, renomear ou descartar.
+Versão anterior dos slides, com dados ainda em verificação. A versão apresentada está na página da [SASE 2025](../2025-07_sase-antitrust-industrial-policy/index.qmd).
 
 <a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

@@ -1,0 +1,10 @@
+---
+title: 'Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária'
+date: 2026-11-25
+when: "25 nov. 2026"
+categories: ["dissertação", "educação superior", "CEM"]
+---
+
+II Seminário Políticas Educacionais no Brasil (CEM-USP), 25 de novembro de 2026.
+
+<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
