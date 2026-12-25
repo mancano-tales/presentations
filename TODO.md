@@ -2,7 +2,7 @@
 
 ## Pendente
 
-- [ ] Confirmar o ano e a ocasião da resenha de Schedelik (hoje: 2024, pela data do arquivo)
+- [x] Resenha de Schedelik: nunca foi apresentada (autor, 2026-12-25); saiu da lista, e a página continua no endereço
 - [ ] Localizar os slides das apresentações listadas sem slides em `index.qmd`
 - [ ] Abrir PR em `mancano-tales.github.io` adicionando link "Apresentações" na navegação, apontando para https://mancano-tales.github.io/presentations/ (ver `MancanoSync/0-meta/plan/2026-08-25_Plano_Criar_Repo_Presentations.md` WP7)
 

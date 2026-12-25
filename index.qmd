@@ -5,6 +5,7 @@ listing:
   contents:
     - "talks/*/index.qmd"
     - "!talks/2025_antitrust-industrial-policy-verify-data/index.qmd"
+    - "!talks/2023_book-review-upgrading-regimes/index.qmd"
   type: table
   fields: [when, title, categories]
   field-display-names:
