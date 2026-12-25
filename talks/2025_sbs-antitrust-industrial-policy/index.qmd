@@ -23,6 +23,6 @@ place-en: 'USP, São Paulo'
 Com · [With]{lang=en}: André Vereta-Nahoum
 :::
 
-<iframe class="talk-slides" src="2025-07_SBS-22_Antitruste-Politica-Industrial.pdf#view=FitH" title="Slides: Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)"></iframe>
+<iframe class="talk-slides" src="2025-07_SBS-22_Antitruste-Politica-Industrial.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)"></iframe>
 
 <p class="talk-open"><a href="2025-07_SBS-22_Antitruste-Politica-Industrial.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

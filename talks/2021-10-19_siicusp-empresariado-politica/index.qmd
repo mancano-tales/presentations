@@ -23,6 +23,6 @@ place-en: 'FFLCH-USP'
 Com · [With]{lang=en}: Flávia Couto e Silva, Laura Guidugli Godoy, Rafael da Silva Costa, Yasmim Soares Ribeiro
 :::
 
-<iframe class="talk-slides" src="2021-10-19_SIICUSP-29_Empresariado-e-Politica.pdf#view=FitH" title="Slides: Empresariado e política no Brasil"></iframe>
+<iframe class="talk-slides" src="2021-10-19_SIICUSP-29_Empresariado-e-Politica.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Empresariado e política no Brasil"></iframe>
 
 <p class="talk-open"><a href="2021-10-19_SIICUSP-29_Empresariado-e-Politica.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

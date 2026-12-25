@@ -23,6 +23,6 @@ place-en: 'FFLCH-USP'
 Com · [With]{lang=en}: Lucas de Paula Fonseca
 :::
 
-<iframe class="talk-slides" src="2020-11-11_SIICUSP-28_Empresariado-Dilma.pdf#view=FitH" title="Slides: O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
+<iframe class="talk-slides" src="2020-11-11_SIICUSP-28_Empresariado-Dilma.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
 
 <p class="talk-open"><a href="2020-11-11_SIICUSP-28_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -19,6 +19,6 @@ X Seminário Discente do PPGS-USP · USP, São Paulo · 9 nov. 2026
 10th PPGS-USP Graduate Student Seminar (Sociology) · USP, São Paulo · 9 Nov 2026
 :::
 
-<iframe class="talk-slides" src="2026-11-09_PPGS-USP-Seminario-Discente-10_Politica-Redistributiva.pdf#view=FitH" title="Slides: A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025"></iframe>
+<iframe class="talk-slides" src="2026-11-09_PPGS-USP-Seminario-Discente-10_Politica-Redistributiva.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025"></iframe>
 
 <p class="talk-open"><a href="2026-11-09_PPGS-USP-Seminario-Discente-10_Politica-Redistributiva.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

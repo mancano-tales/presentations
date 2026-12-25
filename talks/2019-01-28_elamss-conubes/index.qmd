@@ -19,6 +19,6 @@ I ELAMSS, Encontro Latino-Americano de Movimentos Socioespaciais e Socioterritor
 1st ELAMSS, Latin American Meeting on Socio-spatial and Socio-territorial Movements · IPPRI-UNESP, São Paulo · 28–31 Jan 2019
 :::
 
-<iframe class="talk-slides" src="2019-01-28_ELAMSS_CONUBES.pdf#view=FitH" title="Slides: 42º CONUBES e a dinâmica política dos espaços estudantis"></iframe>
+<iframe class="talk-slides" src="2019-01-28_ELAMSS_CONUBES.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: 42º CONUBES e a dinâmica política dos espaços estudantis"></iframe>
 
 <p class="talk-open"><a href="2019-01-28_ELAMSS_CONUBES.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -19,6 +19,6 @@ place-en: 'Online'
 20th Brazilian Congress of Sociology (SBS) · Online · 12–17 Jul 2021
 :::
 
-<iframe class="talk-slides" src="2021-07_SBS-20_Empresariado-Dilma.pdf#view=FitH" title="Slides: O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
+<iframe class="talk-slides" src="2021-07_SBS-20_Empresariado-Dilma.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
 
 <p class="talk-open"><a href="2021-07_SBS-20_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

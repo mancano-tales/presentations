@@ -19,6 +19,6 @@ I Seminário Interno do KRISIS · USP, São Paulo · 10 ago. 2023
 1st KRISIS Internal Seminar · USP, São Paulo · 10 Aug 2023
 :::
 
-<iframe class="talk-slides" src="2023-08-10_KRISIS_Atitudes-Empresariais.pdf#view=FitH" title="Slides: Atitudes Empresariais"></iframe>
+<iframe class="talk-slides" src="2023-08-10_KRISIS_Atitudes-Empresariais.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Atitudes Empresariais"></iframe>
 
 <p class="talk-open"><a href="2023-08-10_KRISIS_Atitudes-Empresariais.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -23,6 +23,6 @@ III Congresso de Ciências Sociais da UNESP · FCLAr-UNESP, Araraquara · 25–2
 Com · [With]{lang=en}: Ana Laura Ramalho Appy, Isadora Oliveira
 :::
 
-<iframe class="talk-slides" src="2023-09_Congresso-UNESP-3_Rede-InovaUSP.pdf#view=FitH" title="Slides: Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)"></iframe>
+<iframe class="talk-slides" src="2023-09_Congresso-UNESP-3_Rede-InovaUSP.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)"></iframe>
 
 <p class="talk-open"><a href="2023-09_Congresso-UNESP-3_Rede-InovaUSP.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

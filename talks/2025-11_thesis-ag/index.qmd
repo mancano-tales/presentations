@@ -18,6 +18,6 @@ AG Meeting, Economia Política Comparada · Universität Konstanz · 18 nov. 202
 AG Meeting, Comparative Political Economy · University of Konstanz · 18 Nov 2025
 :::
 
-<iframe class="talk-slides" src="2025-11-18_Konstanz-AG-Meeting_Four-Worlds.pdf#view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform"></iframe>
+<iframe class="talk-slides" src="2025-11-18_Konstanz-AG-Meeting_Four-Worlds.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform"></iframe>
 
 <p class="talk-open"><a href="2025-11-18_Konstanz-AG-Meeting_Four-Worlds.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

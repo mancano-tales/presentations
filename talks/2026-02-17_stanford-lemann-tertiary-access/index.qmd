@@ -18,6 +18,6 @@ Seminário EDUC 404, Lemann Center · Stanford University · 17 fev. 2026
 EDUC 404 seminar, Lemann Center · Stanford University · 17 Feb 2026
 :::
 
-<iframe class="talk-slides" src="2026-02-17_Stanford-Lemann-Center_Tertiary-Access.pdf#view=FitH" title="Slides: How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)"></iframe>
+<iframe class="talk-slides" src="2026-02-17_Stanford-Lemann-Center_Tertiary-Access.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)"></iframe>
 
 <p class="talk-open"><a href="2026-02-17_Stanford-Lemann-Center_Tertiary-Access.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

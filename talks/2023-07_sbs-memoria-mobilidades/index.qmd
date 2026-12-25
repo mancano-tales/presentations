@@ -23,6 +23,6 @@ place-en: 'UFPA, Belém'
 Com · [With]{lang=en}: Bianca Freire-Medeiros, Henrique Assi Hernandes
 :::
 
-<iframe class="talk-slides" src="2023-07_SBS-21_SBS-Memoria.pdf#view=FitH" title="Slides: Projeto SBS Memória: pertencimentos e mobilidades socioespaciais"></iframe>
+<iframe class="talk-slides" src="2023-07_SBS-21_SBS-Memoria.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Projeto SBS Memória: pertencimentos e mobilidades socioespaciais"></iframe>
 
 <p class="talk-open"><a href="2023-07_SBS-21_SBS-Memoria.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

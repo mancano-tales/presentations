@@ -19,6 +19,6 @@ II Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 25 nov
 2nd Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 25 Nov 2026
 :::
 
-<iframe class="talk-slides" src="2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf#view=FitH" title="Slides: Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária"></iframe>
+<iframe class="talk-slides" src="2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária"></iframe>
 
 <p class="talk-open"><a href="2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

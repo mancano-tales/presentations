@@ -23,6 +23,6 @@ Methods in Action webinar (LAPS-USP) · Online · 12 Aug 2021
 Com · [With]{lang=en}: Lucas Queiroz, Lucas Fonseca, Matheus Bittar, Moisés Souza de Sena
 :::
 
-<iframe class="talk-slides" src="2021-08-12_Webinar-Metodos-em-Acao_Solidariedade-Pandemia.pdf#view=FitH" title="Slides: \"Solidariedade\" em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital"></iframe>
+<iframe class="talk-slides" src="2021-08-12_Webinar-Metodos-em-Acao_Solidariedade-Pandemia.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: \"Solidariedade\" em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital"></iframe>
 
 <p class="talk-open"><a href="2021-08-12_Webinar-Metodos-em-Acao_Solidariedade-Pandemia.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

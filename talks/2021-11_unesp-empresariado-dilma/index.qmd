@@ -19,6 +19,6 @@ I Congresso de Ciências Sociais da UNESP · FCLAr-UNESP · 8–12 nov. 2021
 1st UNESP Social Sciences Congress · FCLAr-UNESP · 8–12 Nov 2021
 :::
 
-<iframe class="talk-slides" src="2021-11_Congresso-UNESP-1_Empresariado-Dilma.pdf#view=FitH" title="Slides: O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff"></iframe>
+<iframe class="talk-slides" src="2021-11_Congresso-UNESP-1_Empresariado-Dilma.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff"></iframe>
 
 <p class="talk-open"><a href="2021-11_Congresso-UNESP-1_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

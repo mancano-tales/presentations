@@ -22,6 +22,6 @@ SPSAS on Regulatory Governance · FGV, São Paulo · 5 Aug 2026
 Com · [With]{lang=en}: André Vereta-Nahoum
 :::
 
-<iframe class="talk-slides" src="2026-08-05_SPSAS-Regulatory-Governance_Antitrust.pdf#view=FitH" title="Slides: Antitrust as Industrial Policy"></iframe>
+<iframe class="talk-slides" src="2026-08-05_SPSAS-Regulatory-Governance_Antitrust.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Antitrust as Industrial Policy"></iframe>
 
 <p class="talk-open"><a href="2026-08-05_SPSAS-Regulatory-Governance_Antitrust.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

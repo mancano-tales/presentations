@@ -19,6 +19,6 @@ Oficina da Frente de Pesquisa CERES · IESP-UERJ · 17 dez. 2026
 CERES research group workshop · IESP-UERJ · 17 Dec 2026
 :::
 
-<iframe class="talk-slides" src="2026-12-17_CERES-IESP_Git-na-Rotina-de-Pesquisa.pdf#view=FitH" title="Slides: Como usar o Git na Rotina de Pesquisa"></iframe>
+<iframe class="talk-slides" src="2026-12-17_CERES-IESP_Git-na-Rotina-de-Pesquisa.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Como usar o Git na Rotina de Pesquisa"></iframe>
 
 <p class="talk-open"><a href="2026-12-17_CERES-IESP_Git-na-Rotina-de-Pesquisa.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -18,6 +18,6 @@ Politics, Policy and Society Brown Bag Seminar · Universität Konstanz · 12 de
 Politics, Policy and Society Brown Bag Seminar · University of Konstanz · 12 Dec 2025
 :::
 
-<iframe class="talk-slides" src="2025-12-12_Konstanz-Brown-Bag_Four-Worlds.pdf#view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis"></iframe>
+<iframe class="talk-slides" src="2025-12-12_Konstanz-Brown-Bag_Four-Worlds.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis"></iframe>
 
 <p class="talk-open"><a href="2025-12-12_Konstanz-Brown-Bag_Four-Worlds.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

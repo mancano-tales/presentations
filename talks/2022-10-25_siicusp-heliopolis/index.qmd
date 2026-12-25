@@ -19,6 +19,6 @@ place-en: 'FFLCH-USP'
 30th SIICUSP, USP undergraduate research symposium · FFLCH-USP · 25 Oct 2022
 :::
 
-<iframe class="talk-slides" src="2022-10-25_SIICUSP-30_Heliopolis.pdf#view=FitH" title="Slides: Dando conta da crise: a formação da favela de Heliópolis, de suas associações e a importância dessas organizações"></iframe>
+<iframe class="talk-slides" src="2022-10-25_SIICUSP-30_Heliopolis.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Dando conta da crise: a formação da favela de Heliópolis, de suas associações e a importância dessas organizações"></iframe>
 
 <p class="talk-open"><a href="2022-10-25_SIICUSP-30_Heliopolis.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

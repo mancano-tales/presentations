@@ -23,6 +23,6 @@ place-en: 'Unicamp, Campinas'
 Com · [With]{lang=en}: Victor Gabriel Alcantara
 :::
 
-<iframe class="talk-slides" src="2024-10_ANPOCS-48_Iniciacao-Cientifica.pdf#view=FitH" title="Slides: Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)"></iframe>
+<iframe class="talk-slides" src="2024-10_ANPOCS-48_Iniciacao-Cientifica.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)"></iframe>
 
 <p class="talk-open"><a href="2024-10_ANPOCS-48_Iniciacao-Cientifica.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

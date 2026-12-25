@@ -6,6 +6,6 @@ date-format: "YYYY"
 
 Resenha do livro de Michael Schedelik (2023), preparada para a revista *Latin American Politics and Society*.
 
-<iframe class="talk-slides" src="2024_Schedelik_Upgrading-Regimes_Book-Review.pdf#view=FitH" title="Slides: Upgrading Regimes"></iframe>
+<iframe class="talk-slides" src="2024_Schedelik_Upgrading-Regimes_Book-Review.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Upgrading Regimes"></iframe>
 
 <p class="talk-open"><a href="2024_Schedelik_Upgrading-Regimes_Book-Review.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

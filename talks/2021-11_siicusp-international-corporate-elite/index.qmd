@@ -18,6 +18,6 @@ place-en: 'Online'
 29th SIICUSP, international stage · Online · 29 Nov–2 Dec 2021
 :::
 
-<iframe class="talk-slides" src="2021-11_SIICUSP-29-International_Corporate-Elite.pdf#view=FitH" title="Slides: The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration"></iframe>
+<iframe class="talk-slides" src="2021-11_SIICUSP-29-International_Corporate-Elite.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration"></iframe>
 
 <p class="talk-open"><a href="2021-11_SIICUSP-29-International_Corporate-Elite.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -19,6 +19,6 @@ II Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 26 nov
 2nd Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 26 Nov 2026
 :::
 
-<iframe class="talk-slides" src="2026-11-26_CEM-Seminario-2_Clivagens-Politicas.pdf#view=FitH" title="Slides: Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento"></iframe>
+<iframe class="talk-slides" src="2026-11-26_CEM-Seminario-2_Clivagens-Politicas.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento"></iframe>
 
 <p class="talk-open"><a href="2026-11-26_CEM-Seminario-2_Clivagens-Politicas.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

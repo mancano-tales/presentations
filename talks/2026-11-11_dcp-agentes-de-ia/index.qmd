@@ -27,12 +27,12 @@ Com · [With]{lang=en}: Manoel Galdino, Felipe Lamarca
 
 ## Sessão 1: O que muda quando o modelo pode agir
 
-<iframe class="talk-slides" src="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-1.pdf#view=FitH" title="Slides: Agentes de IA para Pesquisa, sessão 1"></iframe>
+<iframe class="talk-slides" src="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-1.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Agentes de IA para Pesquisa, sessão 1"></iframe>
 
 <p class="talk-open"><a href="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-1.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>
 
 ## Sessão 2: Habilidades práticas e governança
 
-<iframe class="talk-slides" src="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-2.pdf#view=FitH" title="Slides: Agentes de IA para Pesquisa, sessão 2"></iframe>
+<iframe class="talk-slides" src="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-2.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Agentes de IA para Pesquisa, sessão 2"></iframe>
 
 <p class="talk-open"><a href="2026-11-11_DCP-USP-Seminario-Discente_Agentes-de-IA_Sessao-2.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

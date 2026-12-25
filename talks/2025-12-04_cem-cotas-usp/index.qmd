@@ -23,6 +23,6 @@ I Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 4 dez. 
 Com · [With]{lang=en}: Henrique Assi Hernandes, Lucas Fonseca, Moisés Souza de Sena
 :::
 
-<iframe class="talk-slides" src="2025-12-04_CEM-Seminario-1_Cotas-USP.pdf#view=FitH" title="Slides: A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados"></iframe>
+<iframe class="talk-slides" src="2025-12-04_CEM-Seminario-1_Cotas-USP.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados"></iframe>
 
 <p class="talk-open"><a href="2025-12-04_CEM-Seminario-1_Cotas-USP.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>
