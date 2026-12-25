@@ -29,7 +29,7 @@ h1, h2, h3, h4, .quarto-title-block .title {
 
 /* Largura de leitura confortável — page-layout: full esticaria o conteúdo full-bleed */
 #quarto-document-content {
-  max-width: 900px;
+  max-width: 1100px;
 }
 
 /* Tabela de apresentações */
@@ -67,8 +67,8 @@ h1, h2, h3, h4, .quarto-title-block .title {
 }
 
 /* Página de cada apresentação: evento, lugar e data, e os slides abertos ali mesmo */
-#title-block-header .quarto-title-meta {
-  display: none;
+.quarto-title-meta {
+  display: none !important;
 }
 
 .talk-event {
