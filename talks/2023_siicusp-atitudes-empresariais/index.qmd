@@ -1,10 +1,24 @@
 ---
 title: 'Atitudes Empresariais e Internacionalização: um estudo de grandes empresas brasileiras'
+title-en: 'Business attitudes and internationalization: a study of large Brazilian firms'
 date: 2023-12-12
-when: "12 dez. 2023"
-categories: ["empresariado", "SIICUSP"]
+when: '12 dez. 2023'
+when-en: '12 Dec 2023'
+event: '31º SIICUSP'
+event-en: '31st SIICUSP, USP undergraduate research symposium'
+place: 'FFLCH-USP'
+place-en: 'FFLCH-USP'
 ---
 
-31º SIICUSP, FFLCH-USP, 12 de dezembro de 2023, mesa "História Econômica 1".
+::: {.talk-event}
+31º SIICUSP · FFLCH-USP · 12 dez. 2023
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**Business attitudes and internationalization: a study of large Brazilian firms**\
+31st SIICUSP, USP undergraduate research symposium · FFLCH-USP · 12 Dec 2023
+:::
+
+<iframe class="talk-slides" src="2023-12-12_SIICUSP-31_Atitudes-Empresariais.pdf#view=FitH" title="Slides: Atitudes Empresariais e Internacionalização: um estudo de grandes empresas brasileiras"></iframe>
+
+<p class="talk-open"><a href="2023-12-12_SIICUSP-31_Atitudes-Empresariais.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -61,32 +61,42 @@ h1, h2, h3, h4, .quarto-title-block .title {
   font-weight: 500;
 }
 
-.listing-categories {
-  display: inline-block;
-  background-color: var(--accent-tint);
-  color: var(--accent-deep);
-  border-radius: 999px;
-  padding: 0.15rem 0.7rem;
-  font-size: 0.82rem;
+/* Lista: data e lugar sem quebrar no meio */
+.quarto-listing-table.table td:first-child {
+  white-space: nowrap;
+}
+
+/* Página de cada apresentação: evento, lugar e data, e os slides abertos ali mesmo */
+#title-block-header .quarto-title-meta {
+  display: none;
+}
+
+.talk-event {
   font-weight: 500;
 }
 
-/* Botão de download de cada talk */
-.talk-download {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 0.5rem 1.1rem;
-  background-color: var(--accent);
-  color: #fff;
-  border: 1px solid var(--accent);
+.talk-event p,
+.talk-event-en p,
+.talk-coauthors p {
+  margin-bottom: 0.25rem;
+}
+
+.talk-event-en,
+.talk-coauthors {
+  color: var(--ink-soft);
+}
+
+.talk-slides {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin-top: 1.25rem;
+  border: 1px solid var(--rule);
   border-radius: 4px;
-  text-decoration: none;
-  font-weight: 500;
-  transition: background-color 0.15s ease;
+  background: var(--paper-shade);
 }
 
-.talk-download:hover {
-  background-color: var(--accent-deep);
-  border-color: var(--accent-deep);
-  color: #fff;
+.talk-open {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
 }

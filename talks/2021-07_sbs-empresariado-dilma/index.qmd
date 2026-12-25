@@ -1,11 +1,24 @@
 ---
 title: 'O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff'
+title-en: 'The industrial business elite of multinationals and its break with the Dilma Rousseff government'
 date: 2021-07-12
-date-format: "MMMM [de] YYYY"
-when: "12–17 jul. 2021"
-categories: ["empresariado", "SBS"]
+when: '12–17 jul. 2021'
+when-en: '12–17 Jul 2021'
+event: '20º Congresso Brasileiro de Sociologia (SBS)'
+event-en: '20th Brazilian Congress of Sociology (SBS)'
+place: 'On-line'
+place-en: 'Online'
 ---
 
-20º Congresso Brasileiro de Sociologia (SBS), on-line, de 12 a 17 de julho de 2021, modalidade Sociólogos do Futuro.
+::: {.talk-event}
+20º Congresso Brasileiro de Sociologia (SBS) · On-line · 12–17 jul. 2021
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**The industrial business elite of multinationals and its break with the Dilma Rousseff government**\
+20th Brazilian Congress of Sociology (SBS) · Online · 12–17 Jul 2021
+:::
+
+<iframe class="talk-slides" src="2021-07_SBS-20_Empresariado-Dilma.pdf#view=FitH" title="Slides: O Empresariado Industrial de Multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
+
+<p class="talk-open"><a href="2021-07_SBS-20_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

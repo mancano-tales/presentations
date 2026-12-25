@@ -1,10 +1,28 @@
 ---
 title: 'O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff'
+title-en: 'The industrial business elite of multinationals and its break with the Dilma Rousseff government'
 date: 2020-11-11
-when: "11 nov. 2020"
-categories: ["empresariado", "SIICUSP"]
+when: '11 nov. 2020'
+when-en: '11 Nov 2020'
+event: '28º SIICUSP'
+event-en: '28th SIICUSP, USP undergraduate research symposium'
+place: 'FFLCH-USP'
+place-en: 'FFLCH-USP'
 ---
 
-28º Simpósio Internacional de Iniciação Científica e Tecnológica da USP (SIICUSP), FFLCH-USP, 11 de novembro de 2020, mesa 28, "Política, partidos, instituições". Com Lucas de Paula Fonseca.
+::: {.talk-event}
+28º SIICUSP · FFLCH-USP · 11 nov. 2020
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**The industrial business elite of multinationals and its break with the Dilma Rousseff government**\
+28th SIICUSP, USP undergraduate research symposium · FFLCH-USP · 11 Nov 2020
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: Lucas de Paula Fonseca
+:::
+
+<iframe class="talk-slides" src="2020-11-11_SIICUSP-28_Empresariado-Dilma.pdf#view=FitH" title="Slides: O empresariado industrial de multinacionais e o afastamento do governo Dilma Rousseff"></iframe>
+
+<p class="talk-open"><a href="2020-11-11_SIICUSP-28_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

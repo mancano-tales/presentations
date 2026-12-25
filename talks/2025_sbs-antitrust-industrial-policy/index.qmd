@@ -1,11 +1,28 @@
 ---
 title: 'Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)'
+title-en: 'Antitrust as industrial policy: government-sponsored mergers as passive industrial policy in Brazil (1995–2002)'
 date: 2025-07-15
-date-format: "MMMM [de] YYYY"
-when: "15–18 jul. 2025"
-categories: ["antitruste", "SBS"]
+when: '15–18 jul. 2025'
+when-en: '15–18 Jul 2025'
+event: '22º Congresso Brasileiro de Sociologia (SBS)'
+event-en: '22nd Brazilian Congress of Sociology (SBS)'
+place: 'USP, São Paulo'
+place-en: 'USP, São Paulo'
 ---
 
-22º Congresso Brasileiro de Sociologia (SBS), de 15 a 18 de julho de 2025. Com André Vereta-Nahoum.
+::: {.talk-event}
+22º Congresso Brasileiro de Sociologia (SBS) · USP, São Paulo · 15–18 jul. 2025
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**Antitrust as industrial policy: government-sponsored mergers as passive industrial policy in Brazil (1995–2002)**\
+22nd Brazilian Congress of Sociology (SBS) · USP, São Paulo · 15–18 Jul 2025
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: André Vereta-Nahoum
+:::
+
+<iframe class="talk-slides" src="2025-07_SBS-22_Antitruste-Politica-Industrial.pdf#view=FitH" title="Slides: Antitruste como política industrial: as fusões apoiadas pelo governo como política industrial passiva no Brasil (1995–2002)"></iframe>
+
+<p class="talk-open"><a href="2025-07_SBS-22_Antitruste-Politica-Industrial.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

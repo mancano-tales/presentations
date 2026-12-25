@@ -1,10 +1,24 @@
 ---
 title: 'Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária'
+title-en: 'Who pays the bill? Household income, education policy and falling inequality in access to tertiary education'
 date: 2026-11-25
-when: "25 nov. 2026"
-categories: ["dissertação", "educação superior", "CEM"]
+when: '25 nov. 2026'
+when-en: '25 Nov 2026'
+event: 'II Seminário Políticas Educacionais no Brasil'
+event-en: '2nd Seminar on Education Policy in Brazil'
+place: 'CEM-USP, São Paulo'
+place-en: 'CEM-USP, São Paulo'
 ---
 
-II Seminário Políticas Educacionais no Brasil (CEM-USP), 25 de novembro de 2026.
+::: {.talk-event}
+II Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 25 nov. 2026
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**Who pays the bill? Household income, education policy and falling inequality in access to tertiary education**\
+2nd Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 25 Nov 2026
+:::
+
+<iframe class="talk-slides" src="2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf#view=FitH" title="Slides: Quem paga a conta? Renda domiciliar, políticas educacionais e a queda da desigualdade de acesso à educação terciária"></iframe>
+
+<p class="talk-open"><a href="2026-11-25_CEM-Seminario-2_Quem-Paga-a-Conta.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

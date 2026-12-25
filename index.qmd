@@ -1,5 +1,6 @@
 ---
 title: "Apresentações"
+lang: pt
 listing:
   id: talks
   contents:
@@ -7,11 +8,12 @@ listing:
     - "!talks/2025_antitrust-industrial-policy-verify-data/index.qmd"
     - "!talks/2023_book-review-upgrading-regimes/index.qmd"
   type: table
-  fields: [when, title, categories]
+  fields: [when, title, event, place]
   field-display-names:
     when: "Quando"
     title: "Título"
-    categories: "Temas"
+    event: "Evento"
+    place: "Lugar"
   sort: "date desc"
   sort-ui: false
   filter-ui: true
@@ -19,16 +21,5 @@ page-layout: full
 title-block-banner: false
 ---
 
-Lista de apresentações (slides prontos e decks web) de Tales Mançano. Clique em um título para abrir os detalhes e baixar/ver o material.
-
-**Curso:** [Agentes de IA para Pesquisa](https://tales.mancano.org/course-llm-agents-for-research/), minicurso do Seminário Discente DCP-USP 2026, com Manoel Galdino e Felipe Lamarca.
-
 ::: {#talks}
 :::
-
-## Outras apresentações, sem slides aqui
-
-- 10 nov. 2026: XVI Seminário Discente do PPGCP-USP, sessão temática "The Political Economy of Brazilian Public Policy".
-- 2024: "Meta-análise dos estudos sobre evasão na educação superior", XIV Seminário Discente do PPGCP-USP.
-- 28–29 nov. 2023: "Atitudes empresariais frente à internacionalização: um estudo de grandes empresas brasileiras", XI Seminário Fluminense de Sociologia, GT Sociologia Econômica.
-- 12–14 out. 2022: "O Programa de Monitoria (PEEG) na disciplina de Métodos e Técnicas de Pesquisa em Ciências Sociais", pôster coletivo, 7º Congresso de Graduação da USP.

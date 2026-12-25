@@ -1,10 +1,23 @@
 ---
 title: 'The Four "Worlds" of Brazilian Educational Reform: a comparative-historical analysis'
+title-en: 'The Four "Worlds" of Brazilian Educational Reform: a comparative-historical analysis'
 date: 2025-12-03
-when: "3 dez. 2025"
-categories: ["dissertação", "educação superior", "CEM"]
+when: '3 dez. 2025'
+when-en: '3 Dec 2025'
+event: 'I Seminário Políticas Educacionais no Brasil'
+event-en: '1st Seminar on Education Policy in Brazil'
+place: 'CEM-USP, São Paulo'
+place-en: 'CEM-USP, São Paulo'
 ---
 
-I Seminário Políticas Educacionais no Brasil (CEM-USP), 3 de dezembro de 2025, mesa 3, "Diferentes Dimensões das Desigualdades nas Políticas Educacionais no Brasil".
+::: {.talk-event}
+I Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 3 dez. 2025
+:::
 
-<a class="talk-download" href="2025-12-03_TMancano_CEM-Slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+1st Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 3 Dec 2025
+:::
+
+<iframe class="talk-slides" src="2025-12-03_CEM-Seminario-1_Four-Worlds.pdf#view=FitH" title="Slides: The Four \"Worlds\" of Brazilian Educational Reform: a comparative-historical analysis"></iframe>
+
+<p class="talk-open"><a href="2025-12-03_CEM-Seminario-1_Four-Worlds.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

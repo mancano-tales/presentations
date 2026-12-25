@@ -1,10 +1,28 @@
 ---
 title: 'A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados'
+title-en: 'The adoption of affirmative action quotas at USP: reputational costs and nested games'
 date: 2025-12-04
-when: "4 dez. 2025"
-categories: ["cotas", "educação superior", "CEM"]
+when: '4 dez. 2025'
+when-en: '4 Dec 2025'
+event: 'I Seminário Políticas Educacionais no Brasil'
+event-en: '1st Seminar on Education Policy in Brazil'
+place: 'CEM-USP, São Paulo'
+place-en: 'CEM-USP, São Paulo'
 ---
 
-I Seminário Políticas Educacionais no Brasil (CEM-USP), 4 de dezembro de 2025, mesa 4, "Mudança Institucional no Ensino Superior". Com Henrique Assi Hernandes, Lucas Fonseca e Moisés Souza de Sena.
+::: {.talk-event}
+I Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 4 dez. 2025
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**The adoption of affirmative action quotas at USP: reputational costs and nested games**\
+1st Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 4 Dec 2025
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: Henrique Assi Hernandes, Lucas Fonseca, Moisés Souza de Sena
+:::
+
+<iframe class="talk-slides" src="2025-12-04_CEM-Seminario-1_Cotas-USP.pdf#view=FitH" title="Slides: A Aprovação das Cotas na USP: custos reputacionais e jogos aninhados"></iframe>
+
+<p class="talk-open"><a href="2025-12-04_CEM-Seminario-1_Cotas-USP.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -1,10 +1,27 @@
 ---
 title: 'Antitrust as Industrial Policy'
+title-en: 'Antitrust as Industrial Policy'
 date: 2026-08-05
-when: "5 ago. 2026"
-categories: ["antitruste", "SPSAS"]
+when: '5 ago. 2026'
+when-en: '5 Aug 2026'
+event: 'SPSAS on Regulatory Governance'
+event-en: 'SPSAS on Regulatory Governance'
+place: 'FGV, São Paulo'
+place-en: 'FGV, São Paulo'
 ---
 
-São Paulo School of Advanced Science (SPSAS) on Regulatory Governance, FGV, São Paulo, Student Flash Talks 1, 5 de agosto de 2026. Trabalho com André Vereta-Nahoum.
+::: {.talk-event}
+SPSAS on Regulatory Governance · FGV, São Paulo · 5 ago. 2026
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+SPSAS on Regulatory Governance · FGV, São Paulo · 5 Aug 2026
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: André Vereta-Nahoum
+:::
+
+<iframe class="talk-slides" src="2026-08-05_SPSAS-Regulatory-Governance_Antitrust.pdf#view=FitH" title="Slides: Antitrust as Industrial Policy"></iframe>
+
+<p class="talk-open"><a href="2026-08-05_SPSAS-Regulatory-Governance_Antitrust.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

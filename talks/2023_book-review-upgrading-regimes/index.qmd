@@ -2,10 +2,10 @@
 title: 'Book Review: The Political Economy of Upgrading Regimes (Michael Schedelik)'
 date: 2024-01-01
 date-format: "YYYY"
-when: "2024"
-categories: ["economia política", "resenha"]
 ---
 
 Resenha do livro de Michael Schedelik (2023), preparada para a revista *Latin American Politics and Society*.
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+<iframe class="talk-slides" src="2024_Schedelik_Upgrading-Regimes_Book-Review.pdf#view=FitH" title="Slides: Upgrading Regimes"></iframe>
+
+<p class="talk-open"><a href="2024_Schedelik_Upgrading-Regimes_Book-Review.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

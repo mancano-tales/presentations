@@ -1,11 +1,8 @@
 ---
 title: 'Antitrust as Industrial Policy (versão anterior)'
 date: 2025-07-01
+draft: true
 date-format: "YYYY"
-when: "2025"
-categories: ["antitruste", "versão anterior"]
 ---
 
 Versão anterior dos slides, com dados ainda em verificação. A versão apresentada está na página da [SASE 2025](../2025-07_sase-antitrust-industrial-policy/index.qmd).
-
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>

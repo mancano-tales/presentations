@@ -1,10 +1,28 @@
 ---
 title: '"Solidariedade" em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital'
+title-en: '"Solidarity" in pandemic times: how students organized aid from USP in the city of São Paulo'
 date: 2021-08-12
-when: "12 ago. 2021"
-categories: ["pandemia", "USP"]
+when: '12 ago. 2021'
+when-en: '12 Aug 2021'
+event: 'Webinar Métodos em Ação (LAPS-USP)'
+event-en: 'Methods in Action webinar (LAPS-USP)'
+place: 'On-line'
+place-en: 'Online'
 ---
 
-Webinar "Métodos em Ação", mesa 1, "O cotidiano, a ciência e a USP no início da pandemia de COVID-19", Laboratório de Pesquisa Social (LAPS), Departamento de Sociologia da USP, 12 de agosto de 2021. Com Lucas Queiroz, Lucas Fonseca, Matheus Bittar e Moisés Souza de Sena.
+::: {.talk-event}
+Webinar Métodos em Ação (LAPS-USP) · On-line · 12 ago. 2021
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**"Solidarity" in pandemic times: how students organized aid from USP in the city of São Paulo**\
+Methods in Action webinar (LAPS-USP) · Online · 12 Aug 2021
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: Lucas Queiroz, Lucas Fonseca, Matheus Bittar, Moisés Souza de Sena
+:::
+
+<iframe class="talk-slides" src="2021-08-12_Webinar-Metodos-em-Acao_Solidariedade-Pandemia.pdf#view=FitH" title="Slides: \"Solidariedade\" em Tempos de Pandemia: como se organizaram as ações estudantis de ajuda a partir da USP da Capital"></iframe>
+
+<p class="talk-open"><a href="2021-08-12_Webinar-Metodos-em-Acao_Solidariedade-Pandemia.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

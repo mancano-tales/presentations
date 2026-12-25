@@ -2,15 +2,18 @@ project:
   type: website
   render:
     - index.qmd
+    - en/index.qmd
     - talks/**/index.qmd
 
 website:
   favicon: favicon.svg
-  title: "Apresentações — Tales Mançano"
+  title: "Tales Mançano"
   navbar:
     left:
       - href: index.qmd
-        text: Todas as apresentações
+        text: Apresentações
+      - href: en/index.qmd
+        text: English
     right:
       - icon: house
         href: https://tales.mancano.org/

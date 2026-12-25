@@ -1,0 +1,26 @@
+---
+title: "Talks"
+lang: en
+listing:
+  id: talks
+  contents:
+    - "../talks/*/index.qmd"
+    - "!../talks/2025_antitrust-industrial-policy-verify-data/index.qmd"
+    - "!../talks/2023_book-review-upgrading-regimes/index.qmd"
+  type: table
+  fields: [when-en, title-en, event-en, place-en]
+  field-display-names:
+    when-en: "When"
+    title-en: "Title"
+    event-en: "Event"
+    place-en: "Place"
+  field-links: [title-en]
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: true
+page-layout: full
+title-block-banner: false
+---
+
+::: {#talks}
+:::

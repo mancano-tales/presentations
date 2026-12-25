@@ -1,10 +1,24 @@
 ---
 title: 'Como usar o Git na Rotina de Pesquisa'
+title-en: 'Using Git in the Research Routine'
 date: 2026-12-17
-when: "17 dez. 2026"
-categories: ["git", "ferramentas", "IA", "CERES"]
+when: '17 dez. 2026'
+when-en: '17 Dec 2026'
+event: 'Oficina da Frente de Pesquisa CERES'
+event-en: 'CERES research group workshop'
+place: 'IESP-UERJ'
+place-en: 'IESP-UERJ'
 ---
 
-Oficina prática na Frente de Pesquisa CERES · IESP-UERJ sobre controle de versões com Git e GitHub na rotina de pesquisa em ciências sociais, combinando repositórios com armazenamento em nuvem (Google Drive/Dropbox), IDEs e agentes de IA.
+::: {.talk-event}
+Oficina da Frente de Pesquisa CERES · IESP-UERJ · 17 dez. 2026
+:::
 
-<a class="talk-download" href="2026-12-17_ceres-iesp_git-na-rotina-de-pesquisa-slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**Using Git in the Research Routine**\
+CERES research group workshop · IESP-UERJ · 17 Dec 2026
+:::
+
+<iframe class="talk-slides" src="2026-12-17_CERES-IESP_Git-na-Rotina-de-Pesquisa.pdf#view=FitH" title="Slides: Como usar o Git na Rotina de Pesquisa"></iframe>
+
+<p class="talk-open"><a href="2026-12-17_CERES-IESP_Git-na-Rotina-de-Pesquisa.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

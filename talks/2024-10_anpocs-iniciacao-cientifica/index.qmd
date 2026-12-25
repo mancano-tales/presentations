@@ -1,11 +1,28 @@
 ---
 title: 'Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)'
+title-en: 'Who does undergraduate research? Socioeconomic inequalities in access to undergraduate research at FFLCH-USP (2010–2022)'
 date: 2024-10-23
-date-format: "MMMM [de] YYYY"
-when: "23–25 out. 2024"
-categories: ["educação superior", "ANPOCS"]
+when: '23–25 out. 2024'
+when-en: '23–25 Oct 2024'
+event: '48º Encontro Anual da ANPOCS'
+event-en: '48th ANPOCS Annual Meeting'
+place: 'Unicamp, Campinas'
+place-en: 'Unicamp, Campinas'
 ---
 
-48º Encontro Anual da ANPOCS, Unicamp, Campinas, de 23 a 25 de outubro de 2024. Com Victor Gabriel Alcantara.
+::: {.talk-event}
+48º Encontro Anual da ANPOCS · Unicamp, Campinas · 23–25 out. 2024
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**Who does undergraduate research? Socioeconomic inequalities in access to undergraduate research at FFLCH-USP (2010–2022)**\
+48th ANPOCS Annual Meeting · Unicamp, Campinas · 23–25 Oct 2024
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: Victor Gabriel Alcantara
+:::
+
+<iframe class="talk-slides" src="2024-10_ANPOCS-48_Iniciacao-Cientifica.pdf#view=FitH" title="Slides: Quem faz Iniciação Científica? Um estudo sobre as desigualdades socioeconômicas no acesso à Iniciação Científica na FFLCH-USP (2010–2022)"></iframe>
+
+<p class="talk-open"><a href="2024-10_ANPOCS-48_Iniciacao-Cientifica.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

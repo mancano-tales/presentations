@@ -1,11 +1,23 @@
 ---
 title: 'The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration'
+title-en: 'The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration'
 date: 2021-11-29
-date-format: "MMMM [de] YYYY"
-when: "29 nov.–2 dez. 2021"
-categories: ["empresariado", "SIICUSP"]
+when: '29 nov.–2 dez. 2021'
+when-en: '29 Nov–2 Dec 2021'
+event: '29º SIICUSP, etapa internacional'
+event-en: '29th SIICUSP, international stage'
+place: 'On-line'
+place-en: 'Online'
 ---
 
-Etapa internacional do 29º SIICUSP, on-line, de 29 de novembro a 2 de dezembro de 2021.
+::: {.talk-event}
+29º SIICUSP, etapa internacional · On-line · 29 nov.–2 dez. 2021
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+29th SIICUSP, international stage · Online · 29 Nov–2 Dec 2021
+:::
+
+<iframe class="talk-slides" src="2021-11_SIICUSP-29-International_Corporate-Elite.pdf#view=FitH" title="Slides: The corporate elite of industrial multinationals and its relation with the Dilma Rousseff administration"></iframe>
+
+<p class="talk-open"><a href="2021-11_SIICUSP-29-International_Corporate-Elite.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

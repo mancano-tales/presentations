@@ -1,10 +1,23 @@
 ---
 title: 'The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis'
+title-en: 'The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis'
 date: 2025-12-12
-when: "12 dez. 2025"
-categories: ["dissertação", "educação superior", "Konstanz"]
+when: '12 dez. 2025'
+when-en: '12 Dec 2025'
+event: 'Politics, Policy and Society Brown Bag Seminar'
+event-en: 'Politics, Policy and Society Brown Bag Seminar'
+place: 'Universität Konstanz'
+place-en: 'University of Konstanz'
 ---
 
-Politics, Policy and Society Brown Bag Seminar, Universität Konstanz, 12 de dezembro de 2025.
+::: {.talk-event}
+Politics, Policy and Society Brown Bag Seminar · Universität Konstanz · 12 dez. 2025
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+Politics, Policy and Society Brown Bag Seminar · University of Konstanz · 12 Dec 2025
+:::
+
+<iframe class="talk-slides" src="2025-12-12_Konstanz-Brown-Bag_Four-Worlds.pdf#view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform: A Comparative-Historical Analysis"></iframe>
+
+<p class="talk-open"><a href="2025-12-12_Konstanz-Brown-Bag_Four-Worlds.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -1,10 +1,23 @@
 ---
 title: 'The Four Worlds of Brazilian Educational Reform'
+title-en: 'The Four Worlds of Brazilian Educational Reform'
 date: 2025-11-18
-when: "18 nov. 2025"
-categories: ["dissertação", "educação superior", "Konstanz"]
+when: '18 nov. 2025'
+when-en: '18 Nov 2025'
+event: 'AG Meeting, Economia Política Comparada'
+event-en: 'AG Meeting, Comparative Political Economy'
+place: 'Universität Konstanz'
+place-en: 'University of Konstanz'
 ---
 
-AG Meeting de Economia Política Comparada, cluster "The Politics of Inequality", Universität Konstanz, 18 de novembro de 2025.
+::: {.talk-event}
+AG Meeting, Economia Política Comparada · Universität Konstanz · 18 nov. 2025
+:::
 
-<a class="talk-download" href="2025-11-18_TMancano_AG-Slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+AG Meeting, Comparative Political Economy · University of Konstanz · 18 Nov 2025
+:::
+
+<iframe class="talk-slides" src="2025-11-18_Konstanz-AG-Meeting_Four-Worlds.pdf#view=FitH" title="Slides: The Four Worlds of Brazilian Educational Reform"></iframe>
+
+<p class="talk-open"><a href="2025-11-18_Konstanz-AG-Meeting_Four-Worlds.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

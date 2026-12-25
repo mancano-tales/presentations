@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           set -e
-          for f in index.qmd $(find talks -name index.qmd); do
+          for f in index.qmd en/index.qmd $(find talks -name index.qmd); do
             quarto render "$f" || true
             out="_site/${f%.qmd}.html"
             if [ ! -f "$out" ]; then
@@ -39,13 +39,14 @@ jobs:
           done
 
       # Mesmo bug (ver acima) também impede o Quarto de copiar os recursos
-      # binários (slides.pdf/pptx) referenciados por link relativo em cada
+      # binários (os PDFs dos slides) referenciados por link relativo em cada
       # talk — copiamos manualmente, preservando a estrutura de pastas.
+      # Só os PDFs vão para o site; os PPTX ficam no repositório, sem publicar.
       - name: Copiar recursos binários dos talks (workaround do mesmo bug)
         shell: bash
         run: |
           set -e
-          find talks -type f ! -name "*.qmd" | while read -r f; do
+          find talks -type f -name "*.pdf" | while read -r f; do
             dest="_site/$f"
             mkdir -p "$(dirname "$dest")"
             cp "$f" "$dest"

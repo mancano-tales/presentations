@@ -1,11 +1,24 @@
 ---
 title: 'O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff'
+title-en: 'The industrial business elite of multinationals and its relationship with the Dilma Rousseff government'
 date: 2021-11-08
-date-format: "MMMM [de] YYYY"
-when: "8–12 nov. 2021"
-categories: ["empresariado", "UNESP"]
+when: '8–12 nov. 2021'
+when-en: '8–12 Nov 2021'
+event: 'I Congresso de Ciências Sociais da UNESP'
+event-en: '1st UNESP Social Sciences Congress'
+place: 'FCLAr-UNESP'
+place-en: 'FCLAr-UNESP'
 ---
 
-I Congresso de Ciências Sociais da UNESP/FCLAr, de 8 a 12 de novembro de 2021.
+::: {.talk-event}
+I Congresso de Ciências Sociais da UNESP · FCLAr-UNESP · 8–12 nov. 2021
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**The industrial business elite of multinationals and its relationship with the Dilma Rousseff government**\
+1st UNESP Social Sciences Congress · FCLAr-UNESP · 8–12 Nov 2021
+:::
+
+<iframe class="talk-slides" src="2021-11_Congresso-UNESP-1_Empresariado-Dilma.pdf#view=FitH" title="Slides: O empresariado industrial de multinacionais e sua relação com o governo Dilma Rousseff"></iframe>
+
+<p class="talk-open"><a href="2021-11_Congresso-UNESP-1_Empresariado-Dilma.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -1,11 +1,28 @@
 ---
 title: 'Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)'
+title-en: 'An innovation network at USP: a study of InovaUSP partnerships (2017–2022)'
 date: 2023-09-25
-date-format: "MMMM [de] YYYY"
-when: "25–29 set. 2023"
-categories: ["inovação", "UNESP"]
+when: '25–29 set. 2023'
+when-en: '25–29 Sep 2023'
+event: 'III Congresso de Ciências Sociais da UNESP'
+event-en: '3rd UNESP Social Sciences Congress'
+place: 'FCLAr-UNESP, Araraquara'
+place-en: 'FCLAr-UNESP, Araraquara'
 ---
 
-III Congresso de Ciências Sociais da UNESP/FCLAr, Araraquara, de 25 a 29 de setembro de 2023. Com Ana Laura Ramalho Appy e Isadora Oliveira.
+::: {.talk-event}
+III Congresso de Ciências Sociais da UNESP · FCLAr-UNESP, Araraquara · 25–29 set. 2023
+:::
 
-<a class="talk-download" href="slides.pptx">Baixar slides (PPTX)</a>
+::: {.talk-event-en lang=en}
+**An innovation network at USP: a study of InovaUSP partnerships (2017–2022)**\
+3rd UNESP Social Sciences Congress · FCLAr-UNESP, Araraquara · 25–29 Sep 2023
+:::
+
+::: {.talk-coauthors}
+Com · [With]{lang=en}: Ana Laura Ramalho Appy, Isadora Oliveira
+:::
+
+<iframe class="talk-slides" src="2023-09_Congresso-UNESP-3_Rede-InovaUSP.pdf#view=FitH" title="Slides: Rede de Inovação na USP: um estudo das relações de parceria do InovaUSP (2017–2022)"></iframe>
+
+<p class="talk-open"><a href="2023-09_Congresso-UNESP-3_Rede-InovaUSP.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

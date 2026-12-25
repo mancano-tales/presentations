@@ -1,10 +1,24 @@
 ---
 title: 'Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento'
+title-en: 'What are the political cleavages of tertiary education in Brazil? Explaining the trajectory of expansion, access and funding policies'
 date: 2026-11-26
-when: "26 nov. 2026"
-categories: ["dissertação", "educação superior", "CEM"]
+when: '26 nov. 2026'
+when-en: '26 Nov 2026'
+event: 'II Seminário Políticas Educacionais no Brasil'
+event-en: '2nd Seminar on Education Policy in Brazil'
+place: 'CEM-USP, São Paulo'
+place-en: 'CEM-USP, São Paulo'
 ---
 
-II Seminário Políticas Educacionais no Brasil (CEM-USP), 26 de novembro de 2026.
+::: {.talk-event}
+II Seminário Políticas Educacionais no Brasil · CEM-USP, São Paulo · 26 nov. 2026
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**What are the political cleavages of tertiary education in Brazil? Explaining the trajectory of expansion, access and funding policies**\
+2nd Seminar on Education Policy in Brazil · CEM-USP, São Paulo · 26 Nov 2026
+:::
+
+<iframe class="talk-slides" src="2026-11-26_CEM-Seminario-2_Clivagens-Politicas.pdf#view=FitH" title="Slides: Quais as clivagens políticas da educação terciária no Brasil? Explicações para a trajetória das políticas de expansão, acesso e financiamento"></iframe>
+
+<p class="talk-open"><a href="2026-11-26_CEM-Seminario-2_Clivagens-Politicas.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

@@ -1,10 +1,23 @@
 ---
 title: 'How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)'
+title-en: 'How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)'
 date: 2026-02-17
-when: "17 fev. 2026"
-categories: ["dissertação", "educação superior", "Stanford"]
+when: '17 fev. 2026'
+when-en: '17 Feb 2026'
+event: 'Seminário EDUC 404, Lemann Center'
+event-en: 'EDUC 404 seminar, Lemann Center'
+place: 'Stanford University'
+place-en: 'Stanford University'
 ---
 
-Seminário EDUC 404 (Brazilian Education), Lemann Center, Graduate School of Education, Stanford University, 17 de fevereiro de 2026.
+::: {.talk-event}
+Seminário EDUC 404, Lemann Center · Stanford University · 17 fev. 2026
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+EDUC 404 seminar, Lemann Center · Stanford University · 17 Feb 2026
+:::
+
+<iframe class="talk-slides" src="2026-02-17_Stanford-Lemann-Center_Tertiary-Access.pdf#view=FitH" title="Slides: How was access to tertiary education redistributed? Policy, expansion and change in the inequality of access (1990s–2020s)"></iframe>
+
+<p class="talk-open"><a href="2026-02-17_Stanford-Lemann-Center_Tertiary-Access.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

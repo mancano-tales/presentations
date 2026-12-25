@@ -1,10 +1,24 @@
 ---
 title: 'A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025'
+title-en: 'The (re)distributive politics of tertiary education reforms in Brazil, 1995–2025'
 date: 2026-11-09
-when: "9 nov. 2026"
-categories: ["dissertação", "educação superior", "USP"]
+when: '9 nov. 2026'
+when-en: '9 Nov 2026'
+event: 'X Seminário Discente do PPGS-USP'
+event-en: '10th PPGS-USP Graduate Student Seminar (Sociology)'
+place: 'USP, São Paulo'
+place-en: 'USP, São Paulo'
 ---
 
-X Seminário Discente do PPGS-USP, 9 de novembro de 2026, ST 4, sessão "Políticas educacionais e Estado".
+::: {.talk-event}
+X Seminário Discente do PPGS-USP · USP, São Paulo · 9 nov. 2026
+:::
 
-<a class="talk-download" href="slides.pdf">Abrir slides (PDF)</a>
+::: {.talk-event-en lang=en}
+**The (re)distributive politics of tertiary education reforms in Brazil, 1995–2025**\
+10th PPGS-USP Graduate Student Seminar (Sociology) · USP, São Paulo · 9 Nov 2026
+:::
+
+<iframe class="talk-slides" src="2026-11-09_PPGS-USP-Seminario-Discente-10_Politica-Redistributiva.pdf#view=FitH" title="Slides: A política (re)distributiva das reformas na educação terciária no Brasil, 1995–2025"></iframe>
+
+<p class="talk-open"><a href="2026-11-09_PPGS-USP-Seminario-Discente-10_Politica-Redistributiva.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>
