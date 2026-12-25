@@ -1,6 +1,7 @@
 ---
 title: "Apresentações"
 listing:
+  id: talks
   contents:
     - "talks/*/index.qmd"
     - "!talks/2025_antitrust-industrial-policy-verify-data/index.qmd"
@@ -21,7 +22,10 @@ Lista de apresentações (slides prontos e decks web) de Tales Mançano. Clique 
 
 **Curso:** [Agentes de IA para Pesquisa](https://tales.mancano.org/course-llm-agents-for-research/), minicurso do Seminário Discente DCP-USP 2026, com Manoel Galdino e Felipe Lamarca.
 
-**Outras apresentações, sem slides aqui:**
+::: {#talks}
+:::
+
+## Outras apresentações, sem slides aqui
 
 - 10 nov. 2026: XVI Seminário Discente do PPGCP-USP, sessão temática "The Political Economy of Brazilian Public Policy".
 - 2024: "Meta-análise dos estudos sobre evasão na educação superior", XIV Seminário Discente do PPGCP-USP.

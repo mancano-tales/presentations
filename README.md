@@ -6,7 +6,7 @@ Repositório de apresentações de Tales Mançano — slides prontos (PDF/PPTX) 
 
 - `talks/<slug>/index.qmd` — metadados do talk (título, data, categorias) e link para o arquivo.
 - `talks/<slug>/slides.pdf|pptx` — arquivo pronto, versionado como está.
-- `talks/<slug>/index.qmd` com `format: revealjs` — para talks feitos como deck web nativo (em vez de arquivo binário).
+- `talks/<slug>/index.qmd` com `format: revealjs` — para talks feitos como deck web nativo (em vez de arquivo binário). O formato se declara no próprio arquivo (`theme: simple`, `slide-number: true`), nunca no `_quarto.yml`: com os dois formatos lá, o revealjs sobrescreve a página HTML de todos os talks.
 - `index.qmd` (raiz) — listagem automática de todos os talks, mais recente primeiro.
 
 ## Curso em repositório próprio
