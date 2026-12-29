@@ -1,0 +1,25 @@
+---
+title: 'Good Description'
+title-en: 'Good Description'
+date: 2026-08-12
+when: '12 ago. 2026'
+when-en: '12 Aug 2026'
+event: 'Discussão do artigo de Daniel de Kadt e Anna Grzymala-Busse (2025)'
+event-en: 'Discussion of the article by Daniel de Kadt and Anna Grzymala-Busse (2025)'
+place: 'USP, São Paulo'
+place-en: 'USP, São Paulo'
+slides-lang: PT
+---
+
+::: {.talk-event}
+Discussão do artigo de Daniel de Kadt e Anna Grzymala-Busse (2025) · USP, São Paulo · 12 ago. 2026
+:::
+
+::: {.talk-event-en lang=en}
+**Good Description**\
+Discussion of the article by Daniel de Kadt and Anna Grzymala-Busse (2025) · USP, São Paulo · 12 Aug 2026
+:::
+
+<iframe class="talk-slides" src="2026-08-12_USP_Good-Description.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: Good Description"></iframe>
+
+<p class="talk-open"><a href="2026-08-12_USP_Good-Description.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>

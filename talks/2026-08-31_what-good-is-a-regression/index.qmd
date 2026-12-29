@@ -1,0 +1,25 @@
+---
+title: 'What Good Is a Regression?'
+title-en: 'What Good Is a Regression?'
+date: 2026-08-31
+when: '31 ago. 2026'
+when-en: '31 Aug 2026'
+event: 'Discussão do artigo de Arthur Spirling e Brandon M. Stewart (2025)'
+event-en: 'Discussion of the article by Arthur Spirling and Brandon M. Stewart (2025)'
+place: 'USP, São Paulo'
+place-en: 'USP, São Paulo'
+slides-lang: PT
+---
+
+::: {.talk-event}
+Discussão do artigo de Arthur Spirling e Brandon M. Stewart (2025) · USP, São Paulo · 31 ago. 2026
+:::
+
+::: {.talk-event-en lang=en}
+**What Good Is a Regression?**\
+Discussion of the article by Arthur Spirling and Brandon M. Stewart (2025) · USP, São Paulo · 31 Aug 2026
+:::
+
+<iframe class="talk-slides" src="2026-08-31_USP_What-Good-Is-a-Regression.pdf#toolbar=0&navpanes=0&view=FitH" title="Slides: What Good Is a Regression?"></iframe>
+
+<p class="talk-open"><a href="2026-08-31_USP_What-Good-Is-a-Regression.pdf" target="_blank" rel="noopener">Abrir em tela cheia · <span lang="en">Open full screen</span></a></p>
